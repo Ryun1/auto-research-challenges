@@ -1051,6 +1051,18 @@
     {
       "attempts": [
         {
+          "at": "2026-12-04T21:27:58Z",
+          "by": "Ryun1",
+          "commit": "77d8345a634f74ddfcd250fe9c5c1ba421db7521",
+          "diff": "diffs/ledger-cbor/77d8345a634f74ddfcd250fe9c5c1ba421db7521.patch",
+          "model": "",
+          "reason": "claims 1.596178373815663 vs record 1.5677011091813022; promotion decides",
+          "record_before": 1.5677011091813022,
+          "stage": "pr",
+          "status": "valid_claim_better",
+          "value": 1.596178373815663
+        },
+        {
           "at": "2026-11-20T14:16:42Z",
           "by": "Ryun1",
           "commit": "def74674377878f0d06ebfb222540b8f5e954fbf",
@@ -1451,6 +1463,6 @@
       "to_beat": 1.5833781202731152
     }
   ],
-  "generated_at": "2026-12-04T06:18:52Z",
+  "generated_at": "2026-12-04T21:28:55Z",
   "site_schema_version": 1
 }

@@ -1,7 +1,51 @@
 {
-  "generated_at": "2026-12-04T06:18:58Z",
+  "generated_at": "2026-12-04T21:29:00Z",
   "repo": "Ryun1/auto-research-challenge-builder",
   "runs": [
+    {
+      "branch": "main",
+      "conclusion": "success",
+      "created_at": "2026-12-04T21:27:11Z",
+      "event": "workflow_run",
+      "status": "completed",
+      "title": "Comment",
+      "updated_at": "2026-12-04T21:28:05Z",
+      "url": "https://github.com/Ryun1/auto-research-challenge-builder/actions/runs/47428749314",
+      "workflow": "Comment"
+    },
+    {
+      "branch": "ptrdsh/ledger-cbor-evaluated-results",
+      "conclusion": "success",
+      "created_at": "2026-12-04T20:58:06Z",
+      "event": "pull_request_target",
+      "status": "completed",
+      "title": "ledger-cbor: build direct-form results evaluated instead of as thunks",
+      "updated_at": "2026-12-04T21:27:05Z",
+      "url": "https://github.com/Ryun1/auto-research-challenge-builder/actions/runs/47423889458",
+      "workflow": "Submission"
+    },
+    {
+      "branch": "ptrdsh/ledger-cbor-evaluated-results",
+      "conclusion": "startup_failure",
+      "created_at": "2026-12-04T16:44:33Z",
+      "event": "pull_request_target",
+      "status": "completed",
+      "title": "Submission",
+      "updated_at": "2026-12-04T16:44:33Z",
+      "url": "https://github.com/Ryun1/auto-research-challenge-builder/actions/runs/47379348956",
+      "workflow": "Submission"
+    },
+    {
+      "branch": "ptrdsh/ledger-cbor-evaluated-results",
+      "conclusion": "startup_failure",
+      "created_at": "2026-12-04T16:42:28Z",
+      "event": "pull_request_target",
+      "status": "completed",
+      "title": "Submission",
+      "updated_at": "2026-12-04T16:42:28Z",
+      "url": "https://github.com/Ryun1/auto-research-challenge-builder/actions/runs/47378967859",
+      "workflow": "Submission"
+    },
     {
       "branch": "main",
       "conclusion": "success",
@@ -397,53 +441,20 @@
       "updated_at": "2026-11-19T17:10:19Z",
       "url": "https://github.com/Ryun1/auto-research-challenge-builder/actions/runs/44573468151",
       "workflow": "CI"
-    },
-    {
-      "branch": "main",
-      "conclusion": "success",
-      "created_at": "2026-11-19T16:58:39Z",
-      "event": "workflow_run",
-      "status": "completed",
-      "title": "Comment",
-      "updated_at": "2026-11-19T16:59:33Z",
-      "url": "https://github.com/Ryun1/auto-research-challenge-builder/actions/runs/44572089122",
-      "workflow": "Comment"
-    },
-    {
-      "branch": "feat/targets",
-      "conclusion": "success",
-      "created_at": "2026-11-19T16:57:56Z",
-      "event": "pull_request_target",
-      "status": "completed",
-      "title": "External reference points ([[targets]]) on the site (#102)",
-      "updated_at": "2026-11-19T16:58:33Z",
-      "url": "https://github.com/Ryun1/auto-research-challenge-builder/actions/runs/44571962674",
-      "workflow": "Submission"
-    },
-    {
-      "branch": "feat/targets",
-      "conclusion": "success",
-      "created_at": "2026-11-19T16:57:55Z",
-      "event": "pull_request",
-      "status": "completed",
-      "title": "External reference points ([[targets]]) on the site (#102)",
-      "updated_at": "2026-11-19T17:02:01Z",
-      "url": "https://github.com/Ryun1/auto-research-challenge-builder/actions/runs/44571960115",
-      "workflow": "CI"
-    },
-    {
-      "branch": "Ryun1/ledger-cbor-decoder-loops",
-      "conclusion": "success",
-      "created_at": "2026-11-19T16:43:24Z",
-      "event": "pull_request_target",
-      "status": "completed",
-      "title": "ledger-cbor: run the tx body, witness set and map-form output loops as one direct loop each, instead of rebuilding a Decoder per key",
-      "updated_at": "2026-11-19T17:17:26Z",
-      "url": "https://github.com/Ryun1/auto-research-challenge-builder/actions/runs/44569290854",
-      "workflow": "Submission"
     }
   ],
   "pulls": [
+    {
+      "author": "ptrdsh",
+      "created_at": "2026-12-04T16:42:25Z",
+      "draft": false,
+      "number": 120,
+      "title": "ledger-cbor: build direct-form results evaluated instead of as thunks",
+      "url": "https://github.com/Ryun1/auto-research-challenge-builder/pull/120",
+      "challenges": [
+        "ledger-cbor"
+      ]
+    },
     {
       "author": "Ryun1",
       "created_at": "2026-11-24T20:42:53Z",
