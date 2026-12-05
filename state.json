@@ -1,7 +1,18 @@
 {
-  "generated_at": "2026-12-05T01:30:08Z",
+  "generated_at": "2026-12-05T01:33:16Z",
   "repo": "Ryun1/auto-research-challenge-builder",
   "runs": [
+    {
+      "branch": "main",
+      "conclusion": null,
+      "created_at": "2026-12-05T01:32:25Z",
+      "event": "push",
+      "status": "in_progress",
+      "title": "cb: patch submissions, 0.1.0 and release binaries (#124)",
+      "updated_at": "2026-12-05T01:32:29Z",
+      "url": "https://github.com/Ryun1/auto-research-challenge-builder/actions/runs/47461989652",
+      "workflow": "CI"
+    },
     {
       "branch": "main",
       "conclusion": "success",
@@ -15,12 +26,12 @@
     },
     {
       "branch": "patch-mode",
-      "conclusion": null,
+      "conclusion": "success",
       "created_at": "2026-12-05T01:27:34Z",
       "event": "pull_request",
-      "status": "in_progress",
+      "status": "completed",
       "title": "cb: patch submissions, 0.1.0 and release binaries",
-      "updated_at": "2026-12-05T01:27:38Z",
+      "updated_at": "2026-12-05T01:31:39Z",
       "url": "https://github.com/Ryun1/auto-research-challenge-builder/actions/runs/47461467417",
       "workflow": "CI"
     },
@@ -430,29 +441,9 @@
       "updated_at": "2026-11-19T18:43:15Z",
       "url": "https://github.com/Ryun1/auto-research-challenge-builder/actions/runs/44579932675",
       "workflow": "Promote"
-    },
-    {
-      "branch": "main",
-      "conclusion": "success",
-      "created_at": "2026-11-19T17:41:35Z",
-      "event": "workflow_run",
-      "status": "completed",
-      "title": "Comment",
-      "updated_at": "2026-11-19T17:42:24Z",
-      "url": "https://github.com/Ryun1/auto-research-challenge-builder/actions/runs/44579904519",
-      "workflow": "Comment"
     }
   ],
   "pulls": [
-    {
-      "author": "Ryun1",
-      "created_at": "2026-12-05T01:27:30Z",
-      "draft": false,
-      "number": 124,
-      "title": "cb: patch submissions, 0.1.0 and release binaries",
-      "url": "https://github.com/Ryun1/auto-research-challenge-builder/pull/124",
-      "challenges": []
-    },
     {
       "author": "Ryun1",
       "created_at": "2026-11-24T20:42:53Z",
