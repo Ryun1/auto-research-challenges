@@ -1,7 +1,40 @@
 {
-  "generated_at": "2026-12-04T23:11:32Z",
+  "generated_at": "2026-12-05T01:30:08Z",
   "repo": "Ryun1/auto-research-challenge-builder",
   "runs": [
+    {
+      "branch": "main",
+      "conclusion": "success",
+      "created_at": "2026-12-05T01:28:21Z",
+      "event": "workflow_run",
+      "status": "completed",
+      "title": "Comment",
+      "updated_at": "2026-12-05T01:29:14Z",
+      "url": "https://github.com/Ryun1/auto-research-challenge-builder/actions/runs/47461549627",
+      "workflow": "Comment"
+    },
+    {
+      "branch": "patch-mode",
+      "conclusion": null,
+      "created_at": "2026-12-05T01:27:34Z",
+      "event": "pull_request",
+      "status": "in_progress",
+      "title": "cb: patch submissions, 0.1.0 and release binaries",
+      "updated_at": "2026-12-05T01:27:38Z",
+      "url": "https://github.com/Ryun1/auto-research-challenge-builder/actions/runs/47461467417",
+      "workflow": "CI"
+    },
+    {
+      "branch": "patch-mode",
+      "conclusion": "success",
+      "created_at": "2026-12-05T01:27:33Z",
+      "event": "pull_request_target",
+      "status": "completed",
+      "title": "cb: patch submissions, 0.1.0 and release binaries",
+      "updated_at": "2026-12-05T01:28:19Z",
+      "url": "https://github.com/Ryun1/auto-research-challenge-builder/actions/runs/47461466674",
+      "workflow": "Submission"
+    },
     {
       "branch": "main",
       "conclusion": "success",
@@ -408,42 +441,18 @@
       "updated_at": "2026-11-19T17:42:24Z",
       "url": "https://github.com/Ryun1/auto-research-challenge-builder/actions/runs/44579904519",
       "workflow": "Comment"
-    },
-    {
-      "branch": "fix/review-followups",
-      "conclusion": "success",
-      "created_at": "2026-11-19T17:40:53Z",
-      "event": "pull_request_target",
-      "status": "completed",
-      "title": "Reference points: compare exact targets with the baseline when nothing is promoted",
-      "updated_at": "2026-11-19T17:41:32Z",
-      "url": "https://github.com/Ryun1/auto-research-challenge-builder/actions/runs/44579781731",
-      "workflow": "Submission"
-    },
-    {
-      "branch": "fix/review-followups",
-      "conclusion": "success",
-      "created_at": "2026-11-19T17:40:53Z",
-      "event": "pull_request",
-      "status": "completed",
-      "title": "Reference points: compare exact targets with the baseline when nothing is promoted",
-      "updated_at": "2026-11-19T17:45:29Z",
-      "url": "https://github.com/Ryun1/auto-research-challenge-builder/actions/runs/44579781633",
-      "workflow": "CI"
-    },
-    {
-      "branch": "main",
-      "conclusion": "success",
-      "created_at": "2026-11-19T17:17:31Z",
-      "event": "workflow_run",
-      "status": "completed",
-      "title": "Comment",
-      "updated_at": "2026-11-19T17:18:21Z",
-      "url": "https://github.com/Ryun1/auto-research-challenge-builder/actions/runs/44575574071",
-      "workflow": "Comment"
     }
   ],
   "pulls": [
+    {
+      "author": "Ryun1",
+      "created_at": "2026-12-05T01:27:30Z",
+      "draft": false,
+      "number": 124,
+      "title": "cb: patch submissions, 0.1.0 and release binaries",
+      "url": "https://github.com/Ryun1/auto-research-challenge-builder/pull/124",
+      "challenges": []
+    },
     {
       "author": "Ryun1",
       "created_at": "2026-11-24T20:42:53Z",
