@@ -28,8 +28,8 @@
   ],
   "challenge": "pedersen",
   "feed_schema_version": 1,
-  "fetched_at": "2026-12-05T06:18:01Z",
-  "generated_at": "2026-12-05T06:18:01Z",
+  "fetched_at": "2026-12-05T07:02:19Z",
+  "generated_at": "2026-12-05T07:02:19Z",
   "policy": {
     "allowed_paths": [
       "challenges/pedersen/candidate/src/**"

@@ -1,7 +1,40 @@
 {
-  "generated_at": "2026-12-05T06:18:08Z",
+  "generated_at": "2026-12-05T07:02:26Z",
   "repo": "Ryun1/auto-research-challenge-builder",
   "runs": [
+    {
+      "branch": "main",
+      "conclusion": "success",
+      "created_at": "2026-12-05T07:00:40Z",
+      "event": "workflow_run",
+      "status": "completed",
+      "title": "Comment",
+      "updated_at": "2026-12-05T07:01:29Z",
+      "url": "https://github.com/Ryun1/auto-research-challenge-builder/actions/runs/47491827968",
+      "workflow": "Comment"
+    },
+    {
+      "branch": "uplc-kit",
+      "conclusion": null,
+      "created_at": "2026-12-05T06:59:55Z",
+      "event": "pull_request",
+      "status": "in_progress",
+      "title": "UPLC kit: a judge for Plutus programs, embedded in cb",
+      "updated_at": "2026-12-05T07:00:09Z",
+      "url": "https://github.com/Ryun1/auto-research-challenge-builder/actions/runs/47491754405",
+      "workflow": "CI"
+    },
+    {
+      "branch": "uplc-kit",
+      "conclusion": "success",
+      "created_at": "2026-12-05T06:59:55Z",
+      "event": "pull_request_target",
+      "status": "completed",
+      "title": "UPLC kit: a judge for Plutus programs, embedded in cb",
+      "updated_at": "2026-12-05T07:00:39Z",
+      "url": "https://github.com/Ryun1/auto-research-challenge-builder/actions/runs/47491753175",
+      "workflow": "Submission"
+    },
     {
       "branch": "main",
       "conclusion": "success",
@@ -15,12 +48,12 @@
     },
     {
       "branch": "uplc-kit",
-      "conclusion": null,
+      "conclusion": "failure",
       "created_at": "2026-12-05T06:15:30Z",
       "event": "pull_request",
-      "status": "in_progress",
+      "status": "completed",
       "title": "UPLC kit: a judge for Plutus programs, embedded in cb",
-      "updated_at": "2026-12-05T06:15:35Z",
+      "updated_at": "2026-12-05T06:20:28Z",
       "url": "https://github.com/Ryun1/auto-research-challenge-builder/actions/runs/47487979067",
       "workflow": "CI"
     },
@@ -408,39 +441,6 @@
       "updated_at": "2026-11-20T14:16:49Z",
       "url": "https://github.com/Ryun1/auto-research-challenge-builder/actions/runs/44742356629",
       "workflow": "Promote"
-    },
-    {
-      "branch": "main",
-      "conclusion": "success",
-      "created_at": "2026-11-20T13:10:40Z",
-      "event": "workflow_run",
-      "status": "completed",
-      "title": "Comment",
-      "updated_at": "2026-11-20T13:11:43Z",
-      "url": "https://github.com/Ryun1/auto-research-challenge-builder/actions/runs/44742008492",
-      "workflow": "Comment"
-    },
-    {
-      "branch": "Ryun1/ledger-cbor-glue2",
-      "conclusion": "success",
-      "created_at": "2026-11-20T12:42:59Z",
-      "event": "pull_request_target",
-      "status": "completed",
-      "title": "ledger-cbor: read Metadatum and Plutus Data in one direct loop each, and build memo hashes evaluated",
-      "updated_at": "2026-11-20T13:10:37Z",
-      "url": "https://github.com/Ryun1/auto-research-challenge-builder/actions/runs/44738097767",
-      "workflow": "Submission"
-    },
-    {
-      "branch": "ledger-cbor-verify-coverage",
-      "conclusion": "success",
-      "created_at": "2026-11-20T12:37:55Z",
-      "event": "workflow_dispatch",
-      "status": "completed",
-      "title": "Preflight",
-      "updated_at": "2026-11-20T13:07:20Z",
-      "url": "https://github.com/Ryun1/auto-research-challenge-builder/actions/runs/44737391419",
-      "workflow": "Preflight"
     }
   ],
   "pulls": [
