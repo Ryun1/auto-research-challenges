@@ -76,42 +76,6 @@
       "value": 1.389467995099713
     },
     {
-      "at": "2026-11-14T19:48:06Z",
-      "by": "Ryun1",
-      "commit": "7e51a48b5277e0863d2838dcbcb1454bd663819f",
-      "slug": "ledger-cbor",
-      "stage": "pr",
-      "status": "infra_failed",
-      "value": null
-    },
-    {
-      "at": "2026-11-14T18:28:37Z",
-      "by": "Ryun1",
-      "commit": "7e51a48b5277e0863d2838dcbcb1454bd663819f",
-      "slug": "ledger-cbor",
-      "stage": "pr",
-      "status": "infra_failed",
-      "value": null
-    },
-    {
-      "at": "2026-11-14T18:08:51Z",
-      "by": "Ryun1",
-      "commit": "7e51a48b5277e0863d2838dcbcb1454bd663819f",
-      "slug": "ledger-cbor",
-      "stage": "pr",
-      "status": "infra_failed",
-      "value": null
-    },
-    {
-      "at": "2026-11-13T18:35:29Z",
-      "by": "Ryun1",
-      "commit": "92e5bfd507f8895bfcf2c74360f99e16405adba6",
-      "slug": "ledger-cbor",
-      "stage": "promotion",
-      "status": "rejected",
-      "value": null
-    },
-    {
       "at": "2026-11-13T17:16:03Z",
       "by": "Ryun1",
       "commit": "93ef03b59087ef088f47eb7812da8210acc681e0",
@@ -138,6 +102,43 @@
       "stage": "pr",
       "status": "valid_claim_better",
       "value": 1.1053536702693507
+    },
+    {
+      "at": "2026-11-13T09:52:29Z",
+      "by": "Ryun1",
+      "commit": "df4933b39b945fd220484eec2a9a4345ed93e4b4",
+      "slug": "ledger-cbor",
+      "stage": "pr",
+      "status": "valid_claim_better",
+      "value": 1.0963363298988489
+    },
+    {
+      "at": "2026-11-12T20:41:26Z",
+      "by": "Ryun1",
+      "commit": "3bf6967fb8862eb9bd6d8e8c0464cd564133ccbf",
+      "former_record": true,
+      "slug": "ledger-cbor",
+      "stage": "promotion",
+      "status": "promoted",
+      "value": 1.013430150878856
+    },
+    {
+      "at": "2026-11-12T20:15:16Z",
+      "by": "Ryun1",
+      "commit": "dd457e911766e2951f723c245f4ce429f46ab823",
+      "slug": "ledger-cbor",
+      "stage": "pr",
+      "status": "valid_claim_better",
+      "value": 1.0106992674008914
+    },
+    {
+      "at": "2026-11-11T18:52:54Z",
+      "by": "Ryun1",
+      "commit": "e8d100ec33458bc1c039862f2cf79c9841e5e230",
+      "slug": "ledger-cbor",
+      "stage": "pr",
+      "status": "valid_claim_better",
+      "value": 1.0134128137894802
     }
   ],
   "challenges": [
@@ -248,6 +249,7 @@
         ],
         "headline": "",
         "judge_note": "",
+        "links": [],
         "metrics": [],
         "name": "",
         "one_line": "Choose which coins a Cardano wallet spends for each payment, and what change it keeps.",
@@ -2581,6 +2583,7 @@
         ],
         "headline": "",
         "judge_note": "",
+        "links": [],
         "metrics": [],
         "name": "",
         "one_line": "Make cardano-ledger decode Cardano transactions in fewer CPU instructions, without changing what it accepts.",
@@ -2965,7 +2968,7 @@
       "to_beat_strict": false
     }
   ],
-  "generated_at": "2026-12-05T22:12:14Z",
+  "generated_at": "2026-12-05T22:25:32Z",
   "site": {
     "accent": "#0f6b7a",
     "accent_dark": "#5cc3d1",
