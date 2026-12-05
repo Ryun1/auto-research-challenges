@@ -80,8 +80,8 @@
   ],
   "challenge": "ledger-cbor",
   "feed_schema_version": 1,
-  "fetched_at": "2026-12-05T08:45:04Z",
-  "generated_at": "2026-12-05T08:45:04Z",
+  "fetched_at": "2026-12-05T08:58:18Z",
+  "generated_at": "2026-12-05T08:58:18Z",
   "policy": {
     "allowed_paths": [
       "challenges/ledger-cbor/candidate/**"

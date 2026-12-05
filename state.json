@@ -1,7 +1,40 @@
 {
-  "generated_at": "2026-12-05T08:45:10Z",
+  "generated_at": "2026-12-05T08:58:23Z",
   "repo": "Ryun1/auto-research-challenge-builder",
   "runs": [
+    {
+      "branch": "main",
+      "conclusion": "success",
+      "created_at": "2026-12-05T08:56:43Z",
+      "event": "workflow_run",
+      "status": "completed",
+      "title": "Comment",
+      "updated_at": "2026-12-05T08:57:36Z",
+      "url": "https://github.com/Ryun1/auto-research-challenge-builder/actions/runs/47501656003",
+      "workflow": "Comment"
+    },
+    {
+      "branch": "site-rebuild",
+      "conclusion": null,
+      "created_at": "2026-12-05T08:55:56Z",
+      "event": "pull_request",
+      "status": "in_progress",
+      "title": "site: multi-page status site (hub, challenge, submission pages, agent briefs)",
+      "updated_at": "2026-12-05T08:56:00Z",
+      "url": "https://github.com/Ryun1/auto-research-challenge-builder/actions/runs/47501590824",
+      "workflow": "CI"
+    },
+    {
+      "branch": "site-rebuild",
+      "conclusion": "success",
+      "created_at": "2026-12-05T08:55:54Z",
+      "event": "pull_request_target",
+      "status": "completed",
+      "title": "site: multi-page status site (hub, challenge, submission pages, agent briefs)",
+      "updated_at": "2026-12-05T08:56:41Z",
+      "url": "https://github.com/Ryun1/auto-research-challenge-builder/actions/runs/47501588737",
+      "workflow": "Submission"
+    },
     {
       "branch": "main",
       "conclusion": "success",
@@ -15,12 +48,12 @@
     },
     {
       "branch": "site-rebuild",
-      "conclusion": null,
+      "conclusion": "success",
       "created_at": "2026-12-05T08:42:41Z",
       "event": "pull_request",
-      "status": "in_progress",
+      "status": "completed",
       "title": "site: multi-page status site (hub, challenge, submission pages, agent briefs)",
-      "updated_at": "2026-12-05T08:42:45Z",
+      "updated_at": "2026-12-05T08:47:51Z",
       "url": "https://github.com/Ryun1/auto-research-challenge-builder/actions/runs/47500491777",
       "workflow": "CI"
     },
@@ -407,39 +440,6 @@
       "title": "coin-select: score multi-asset and datum UTxOs (wallet-multiasset@1)",
       "updated_at": "2026-11-25T11:18:31Z",
       "url": "https://github.com/Ryun1/auto-research-challenge-builder/actions/runs/45603108507",
-      "workflow": "Submission"
-    },
-    {
-      "branch": "main",
-      "conclusion": "success",
-      "created_at": "2026-11-24T20:43:52Z",
-      "event": "workflow_run",
-      "status": "completed",
-      "title": "Comment",
-      "updated_at": "2026-11-24T20:44:44Z",
-      "url": "https://github.com/Ryun1/auto-research-challenge-builder/actions/runs/45483818801",
-      "workflow": "Comment"
-    },
-    {
-      "branch": "coin-select-multiasset",
-      "conclusion": "success",
-      "created_at": "2026-11-24T20:42:57Z",
-      "event": "pull_request",
-      "status": "completed",
-      "title": "coin-select: score multi-asset and datum UTxOs (wallet-multiasset@1)",
-      "updated_at": "2026-11-24T20:47:35Z",
-      "url": "https://github.com/Ryun1/auto-research-challenge-builder/actions/runs/45483663341",
-      "workflow": "CI"
-    },
-    {
-      "branch": "coin-select-multiasset",
-      "conclusion": "success",
-      "created_at": "2026-11-24T20:42:57Z",
-      "event": "pull_request_target",
-      "status": "completed",
-      "title": "coin-select: score multi-asset and datum UTxOs (wallet-multiasset@1)",
-      "updated_at": "2026-11-24T20:43:45Z",
-      "url": "https://github.com/Ryun1/auto-research-challenge-builder/actions/runs/45483663309",
       "workflow": "Submission"
     }
   ],
