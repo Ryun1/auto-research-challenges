@@ -1,0 +1,337 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light dark"><meta name="description" content="Make cardano-ledger decode real mainnet Conway transactions in fewer instructions, without changing what it decodes or what it rejects. The editable code is the src/ of the decoding stack: cardano-ledger-binary (the Decoder monad, Annotator, coders, primitives), cardano-ledger-core and the era packages from Shelley to Conway (the per-field instances, MaryValue, BabbageTxOut, the Conway tx body...)."><title>08a7da0: ledger-cbor: Auto-research challenges</title><link rel="icon" href="data:,"><link rel="preload" href="../../assets/instrument-sans.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/style.css"><link rel="stylesheet" href="../../assets/accent.css"><script src="../../assets/lib.js" defer></script><script src="../../assets/enhance.js" defer></script></head><body data-root="../../"><a href="#main" class="skip">Skip to content</a><header class="site-header"><a href="../../index.html" class="site-title">Auto-research challenges</a><button type="button" class="theme" hidden="" aria-label="Theme: switch light or dark">Theme</button></header><nav aria-label="Breadcrumb" class="crumbs"><ol><li><a href="../../index.html"><bdi>Auto-research challenges</bdi></a></li><li><a href="../../ledger-cbor/index.html"><bdi>Cardano ledger: faster Conway CBOR decoding (cardano-ledger, Haskell)</bdi></a></li><li><span aria-current="page"><bdi>08a7da0</bdi></span></li></ol></nav><main id="main" tabindex="-1"><h1>PR check 08a7da0</h1><p class="sub-id"><code>08a7da0d4a13b814df8e03dbd111c4ee447ec43b</code> <span class="out out-wait"><span aria-hidden="true">◌</span> Claims a record</span></p><section id="verdict" aria-label="Verdict"><p class="verdict">Claims a record at the pull request; only the two runs on main decide. Decisions on main are separate rows in <a href="../../ledger-cbor/index.html#attempts">Attempts</a>.</p></section><section id="facts"><h2>Facts</h2><dl class="facts"><dt>Author</dt><dd><a href="https://github.com/Ryun1" rel="noopener noreferrer"><bdi>Ryun1</bdi></a></dd><dt>Commit</dt><dd><code>08a7da0d4a13b814df8e03dbd111c4ee447ec43b</code></dd><dt>Date</dt><dd><time datetime="2026-11-19T17:18:15Z">2026-11-19 17:18 UTC</time></dd></dl></section><section id="runs"><h2>Runs</h2><div class="table-wrap" tabindex="0" role="region" aria-labelledby="runs-1"><table class="runs stack" role="table"><caption id="runs-1">PR check, <time datetime="2026-11-19T17:18:15Z">2026-11-19 17:18 UTC</time>: Claims a record</caption><thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">Run</th><th scope="col" role="columnheader">Value</th><th scope="col" role="columnheader">Seed</th><th scope="col" role="columnheader">Sandboxed</th><th scope="col" role="columnheader">Paired ratio</th><th scope="col" role="columnheader"><bdi>guard</bdi></th><th scope="col" role="columnheader"><bdi>instructions</bdi></th><th scope="col" role="columnheader"><bdi>n</bdi></th><th scope="col" role="columnheader"><bdi>reference_instructions</bdi></th><th scope="col" role="columnheader"><bdi>speedup</bdi></th><th scope="col" role="columnheader"><bdi>wall_attempts</bdi></th><th scope="col" role="columnheader"><bdi>wall_cross_block</bdi></th><th scope="col" role="columnheader"><bdi>wall_rel_mad_candidate</bdi></th><th scope="col" role="columnheader"><bdi>wall_rel_mad_reference</bdi></th><th scope="col" role="columnheader"><bdi>wall_speedup</bdi></th></tr></thead><tbody role="rowgroup"><tr role="row"><th scope="row" role="rowheader">1</th><td class="num" role="cell" data-label="Value">1.393×</td><td role="cell" data-label="Seed"><code>2033923771746935797</code></td><td role="cell" data-label="Sandboxed">yes</td><td class="num" role="cell" data-label="Paired ratio">–</td><td class="num" role="cell" data-label="guard"><bdi>pass</bdi></td><td class="num" role="cell" data-label="instructions">93,181,284</td><td class="num" role="cell" data-label="n">800</td><td class="num" role="cell" data-label="reference_instructions">129,762,562</td><td class="num" role="cell" data-label="speedup">1.393×</td><td class="num" role="cell" data-label="wall_attempts">1</td><td class="num" role="cell" data-label="wall_cross_block">0.0208</td><td class="num" role="cell" data-label="wall_rel_mad_candidate">0.0043</td><td class="num" role="cell" data-label="wall_rel_mad_reference">0.013</td><td class="num" role="cell" data-label="wall_speedup">1.3758</td></tr></tbody></table></div></section><section id="diff"><h2>The change</h2><p class="raw"><a href="../../diffs/ledger-cbor/08a7da0d4a13b814df8e03dbd111c4ee447ec43b.patch">Raw patch</a></p><p class="diff-total">4 files: +146 −75 lines, counted over the whole patch.</p><ul class="diff-files"><li><a href="#f0"><span class="diff-name">challenges/ledger-cbor/candidate/cardano-ledger-alonzo/src/Cardano/Ledger/Alonzo/TxWits.hs</span></a> <span class="diff-stat"><span class="diff-add">+21</span> <span class="diff-del">−23</span></span></li><li><a href="#f1"><span class="diff-name">challenges/ledger-cbor/candidate/cardano-ledger-babbage/src/Cardano/Ledger/Babbage/TxOut.hs</span></a> <span class="diff-stat"><span class="diff-add">+28</span> <span class="diff-del">−27</span></span></li><li><a href="#f2"><span class="diff-name">challenges/ledger-cbor/candidate/cardano-ledger-binary/src/Cardano/Ledger/Binary/Decoding/Decoder.hs</span></a> <span class="diff-stat"><span class="diff-add">+83</span> <span class="diff-del">−11</span></span></li><li><a href="#f3"><span class="diff-name">challenges/ledger-cbor/candidate/cardano-ledger-conway/src/Cardano/Ledger/Conway/TxBody.hs</span></a> <span class="diff-stat"><span class="diff-add">+14</span> <span class="diff-del">−14</span></span></li></ul><details open="" id="f0" class="diff-file"><summary><span class="diff-name">challenges/ledger-cbor/candidate/cardano-ledger-alonzo/src/Cardano/Ledger/Alonzo/TxWits.hs</span> <span class="diff-stat"><span class="diff-add">+21</span> <span class="diff-del">−23</span></span></summary><pre class="diff"><span class="dl dl-meta">diff --git a/challenges/ledger-cbor/candidate/cardano-ledger-alonzo/src/Cardano/Ledger/Alonzo/TxWits.hs b/challenges/ledger-cbor/candidate/cardano-ledger-alonzo/src/Cardano/Ledger/Alonzo/TxWits.hs</span>
+<span class="dl dl-meta">index d6f38a7..e27d60d 100644</span>
+<span class="dl dl-meta">--- a/challenges/ledger-cbor/candidate/cardano-ledger-alonzo/src/Cardano/Ledger/Alonzo/TxWits.hs</span>
+<span class="dl dl-meta">+++ b/challenges/ledger-cbor/candidate/cardano-ledger-alonzo/src/Cardano/Ledger/Alonzo/TxWits.hs</span>
+<span class="dl dl-hunk">@@ -78,7 +78,8 @@ import Cardano.Ledger.Binary (</span>
+<span class="dl dl-ctx">   TokenType (..),</span>
+<span class="dl dl-ctx">   allowTag,</span>
+<span class="dl dl-ctx">   decodeAccA,</span>
+<span class="dl dl-del">-  decodeBreakOr,</span>
+<span class="dl dl-add">+  decodeFoldStateIndef,</span>
+<span class="dl dl-add">+  decodeFoldStateN,</span>
+<span class="dl dl-ctx">   decodeList,</span>
+<span class="dl dl-ctx">   decodeListLenOrIndef,</span>
+<span class="dl dl-ctx">   decodeListLikeWithCount,</span>
+<span class="dl dl-hunk">@@ -635,6 +636,13 @@ instance AlonzoEraScript era =&gt; DecCBOR (Annotator (RedeemersRaw era)) where</span>
+<span class="dl dl-ctx"> -- | Encodes memoized bytes created upon construction.</span>
+<span class="dl dl-ctx"> instance AlonzoEraScript era =&gt; EncCBOR (Redeemers era)</span>
+<span class="dl dl-ctx"> </span>
+<span class="dl dl-add">+-- | The witness-set map loop&#39;s state before PV 12: keys seen (a bit mask) and the</span>
+<span class="dl dl-add">+-- accumulated witnesses.</span>
+<span class="dl dl-add">+data TxWitsAccPreV12 era = TxWitsAccPreV12 !Word !(Annotator (AlonzoTxWitsRaw era))</span>
+<span class="dl dl-add">+</span>
+<span class="dl dl-add">+txWitsAccPreV12Value :: TxWitsAccPreV12 era -&gt; Annotator (AlonzoTxWitsRaw era)</span>
+<span class="dl dl-add">+txWitsAccPreV12Value (TxWitsAccPreV12 _ wacc) = wacc</span>
+<span class="dl dl-add">+</span>
+<span class="dl dl-ctx"> instance</span>
+<span class="dl dl-ctx">   (AlonzoEraScript era, DecCBOR (Annotator (NativeScript era))) =&gt;</span>
+<span class="dl dl-ctx">   DecCBOR (Annotator (AlonzoTxWitsRaw era))</span>
+<span class="dl dl-hunk">@@ -695,32 +703,22 @@ instance</span>
+<span class="dl dl-ctx">       decodeTxWitsPreV12 :: Decoder s (Annotator (AlonzoTxWitsRaw era))</span>
+<span class="dl dl-ctx">       decodeTxWitsPreV12 =</span>
+<span class="dl dl-ctx">         decodeMapLenOrIndef &gt;&gt;= \case</span>
+<span class="dl dl-del">-          Just wlen -&gt; decodeTxWitsLenPreV12 wlen 0 (pure emptyTxWitsRaw)</span>
+<span class="dl dl-del">-          Nothing -&gt; decodeTxWitsIndefPreV12 0 (pure emptyTxWitsRaw)</span>
+<span class="dl dl-add">+          Just wlen -&gt;</span>
+<span class="dl dl-add">+            txWitsAccPreV12Value</span>
+<span class="dl dl-add">+              &lt;$&gt; decodeFoldStateN wlen decodeTxWitsStepPreV12 (TxWitsAccPreV12 0 (pure emptyTxWitsRaw))</span>
+<span class="dl dl-add">+          Nothing -&gt;</span>
+<span class="dl dl-add">+            txWitsAccPreV12Value</span>
+<span class="dl dl-add">+              &lt;$&gt; decodeFoldStateIndef decodeTxWitsStepPreV12 (TxWitsAccPreV12 0 (pure emptyTxWitsRaw))</span>
+<span class="dl dl-ctx">       {-# INLINE decodeTxWitsPreV12 #-}</span>
+<span class="dl dl-ctx"> </span>
+<span class="dl dl-del">-      decodeTxWitsLenPreV12 ::</span>
+<span class="dl dl-del">-        Int -&gt;</span>
+<span class="dl dl-del">-        Word -&gt;</span>
+<span class="dl dl-del">-        Annotator (AlonzoTxWitsRaw era) -&gt;</span>
+<span class="dl dl-del">-        Decoder s (Annotator (AlonzoTxWitsRaw era))</span>
+<span class="dl dl-del">-      decodeTxWitsLenPreV12 0 !_ !wacc = pure wacc</span>
+<span class="dl dl-del">-      decodeTxWitsLenPreV12 remaining !wseen !wacc = do</span>
+<span class="dl dl-add">+      -- One key and its value. The keys seen and the accumulator are forced before</span>
+<span class="dl dl-add">+      -- the next key is read, as the bang patterns of the recursive loop did.</span>
+<span class="dl dl-add">+      decodeTxWitsStepPreV12 :: TxWitsAccPreV12 era -&gt; Decoder s (TxWitsAccPreV12 era)</span>
+<span class="dl dl-add">+      decodeTxWitsStepPreV12 (TxWitsAccPreV12 wseen wacc) = do</span>
+<span class="dl dl-ctx">         wkey &lt;- decodeWord</span>
+<span class="dl dl-ctx">         wacc&#39; &lt;- decodeTxWitsFieldPreV12 wseen wacc wkey</span>
+<span class="dl dl-del">-        decodeTxWitsLenPreV12 (remaining - 1) (setBit wseen (fromIntegral wkey)) wacc&#39;</span>
+<span class="dl dl-del">-</span>
+<span class="dl dl-del">-      decodeTxWitsIndefPreV12 ::</span>
+<span class="dl dl-del">-        Word -&gt;</span>
+<span class="dl dl-del">-        Annotator (AlonzoTxWitsRaw era) -&gt;</span>
+<span class="dl dl-del">-        Decoder s (Annotator (AlonzoTxWitsRaw era))</span>
+<span class="dl dl-del">-      decodeTxWitsIndefPreV12 !wseen !wacc =</span>
+<span class="dl dl-del">-        decodeBreakOr &gt;&gt;= \case</span>
+<span class="dl dl-del">-          True -&gt; pure wacc</span>
+<span class="dl dl-del">-          False -&gt; do</span>
+<span class="dl dl-del">-            wkey &lt;- decodeWord</span>
+<span class="dl dl-del">-            wacc&#39; &lt;- decodeTxWitsFieldPreV12 wseen wacc wkey</span>
+<span class="dl dl-del">-            decodeTxWitsIndefPreV12 (setBit wseen (fromIntegral wkey)) wacc&#39;</span>
+<span class="dl dl-add">+        pure (TxWitsAccPreV12 (setBit wseen (fromIntegral wkey)) wacc&#39;)</span>
+<span class="dl dl-add">+      {-# INLINE decodeTxWitsStepPreV12 #-}</span>
+<span class="dl dl-ctx"> </span>
+<span class="dl dl-ctx">       decodeTxWitsFieldPreV12 ::</span>
+<span class="dl dl-ctx">         Word -&gt;</span></pre></details><details open="" id="f1" class="diff-file"><summary><span class="diff-name">challenges/ledger-cbor/candidate/cardano-ledger-babbage/src/Cardano/Ledger/Babbage/TxOut.hs</span> <span class="diff-stat"><span class="diff-add">+28</span> <span class="diff-del">−27</span></span></summary><pre class="diff"><span class="dl dl-meta">diff --git a/challenges/ledger-cbor/candidate/cardano-ledger-babbage/src/Cardano/Ledger/Babbage/TxOut.hs b/challenges/ledger-cbor/candidate/cardano-ledger-babbage/src/Cardano/Ledger/Babbage/TxOut.hs</span>
+<span class="dl dl-meta">index 39f20e9..386c97a 100644</span>
+<span class="dl dl-meta">--- a/challenges/ledger-cbor/candidate/cardano-ledger-babbage/src/Cardano/Ledger/Babbage/TxOut.hs</span>
+<span class="dl dl-meta">+++ b/challenges/ledger-cbor/candidate/cardano-ledger-babbage/src/Cardano/Ledger/Babbage/TxOut.hs</span>
+<span class="dl dl-hunk">@@ -86,6 +86,8 @@ import Cardano.Ledger.Binary (</span>
+<span class="dl dl-ctx">   TokenType (..),</span>
+<span class="dl dl-ctx">   cborError,</span>
+<span class="dl dl-ctx">   decodeBreakOr,</span>
+<span class="dl dl-add">+  decodeFoldStateIndef,</span>
+<span class="dl dl-add">+  decodeFoldStateN,</span>
+<span class="dl dl-ctx">   decodeFullAnnotator,</span>
+<span class="dl dl-ctx">   decodeListLenOrIndef,</span>
+<span class="dl dl-ctx">   decodeMapLenOrIndef,</span>
+<span class="dl dl-hunk">@@ -619,6 +621,16 @@ data DecodingTxOut era = DecodingTxOut</span>
+<span class="dl dl-ctx">   , decodingTxOutScript :: !(StrictMaybe (Script era))</span>
+<span class="dl dl-ctx">   }</span>
+<span class="dl dl-ctx"> </span>
+<span class="dl dl-add">+-- | The state of the map-form output loop before PV 12: keys seen and the fields</span>
+<span class="dl dl-add">+-- decoded so far (lazy, as the recursive loop passed them on).</span>
+<span class="dl dl-add">+data TxOutFieldsAcc era</span>
+<span class="dl dl-add">+  = TxOutFieldsAcc</span>
+<span class="dl dl-add">+      !Word</span>
+<span class="dl dl-add">+      (StrictMaybe (Addr, CompactAddr))</span>
+<span class="dl dl-add">+      (Value era)</span>
+<span class="dl dl-add">+      (Datum era)</span>
+<span class="dl dl-add">+      (StrictMaybe (Script era))</span>
+<span class="dl dl-add">+</span>
+<span class="dl dl-ctx"> decodeTxOut ::</span>
+<span class="dl dl-ctx">   forall s era.</span>
+<span class="dl dl-ctx">   (EraScript era, Val (Value era)) =&gt;</span>
+<span class="dl dl-hunk">@@ -676,34 +688,23 @@ decodeTxOut decAddr = do</span>
+<span class="dl dl-ctx">     decodeFieldsPreV12 :: Decoder s (DecodingTxOut era)</span>
+<span class="dl dl-ctx">     decodeFieldsPreV12 =</span>
+<span class="dl dl-ctx">       decodeMapLenOrIndef &gt;&gt;= \case</span>
+<span class="dl dl-del">-        Just mapLen -&gt; fieldsDef mapLen 0 SNothing mempty NoDatum SNothing</span>
+<span class="dl dl-del">-        Nothing -&gt; fieldsIndef 0 SNothing mempty NoDatum SNothing</span>
+<span class="dl dl-add">+        Just mapLen -&gt; decodeFoldStateN mapLen fieldStep fieldsStart &gt;&gt;= fieldsFinish</span>
+<span class="dl dl-add">+        Nothing -&gt; decodeFoldStateIndef fieldStep fieldsStart &gt;&gt;= fieldsFinish</span>
+<span class="dl dl-ctx">     {-# INLINE decodeFieldsPreV12 #-}</span>
+<span class="dl dl-del">-    fieldsDef ::</span>
+<span class="dl dl-del">-      Int -&gt;</span>
+<span class="dl dl-del">-      Word -&gt;</span>
+<span class="dl dl-del">-      StrictMaybe (Addr, CompactAddr) -&gt;</span>
+<span class="dl dl-del">-      Value era -&gt;</span>
+<span class="dl dl-del">-      Datum era -&gt;</span>
+<span class="dl dl-del">-      StrictMaybe (Script era) -&gt;</span>
+<span class="dl dl-del">-      Decoder s (DecodingTxOut era)</span>
+<span class="dl dl-del">-    fieldsDef 0 !keysSeen addrF valF datumF scriptF =</span>
+<span class="dl dl-add">+    -- The map loop&#39;s state: keys seen (forced before the next key is read, as the</span>
+<span class="dl dl-add">+    -- bang pattern of the recursive loop did) and the values as they came.</span>
+<span class="dl dl-add">+    fieldsStart :: TxOutFieldsAcc era</span>
+<span class="dl dl-add">+    fieldsStart = TxOutFieldsAcc 0 SNothing mempty NoDatum SNothing</span>
+<span class="dl dl-add">+    fieldsFinish :: TxOutFieldsAcc era -&gt; Decoder s (DecodingTxOut era)</span>
+<span class="dl dl-add">+    fieldsFinish (TxOutFieldsAcc keysSeen addrF valF datumF scriptF) =</span>
+<span class="dl dl-ctx">       fieldsDone keysSeen addrF valF datumF scriptF</span>
+<span class="dl dl-del">-    fieldsDef pairsLeft !keysSeen addrF valF datumF scriptF =</span>
+<span class="dl dl-del">-      let !pairsLeft&#39; = pairsLeft - 1</span>
+<span class="dl dl-del">-       in decodeField keysSeen addrF valF datumF scriptF (fieldsDef pairsLeft&#39;)</span>
+<span class="dl dl-del">-    fieldsIndef ::</span>
+<span class="dl dl-del">-      Word -&gt;</span>
+<span class="dl dl-del">-      StrictMaybe (Addr, CompactAddr) -&gt;</span>
+<span class="dl dl-del">-      Value era -&gt;</span>
+<span class="dl dl-del">-      Datum era -&gt;</span>
+<span class="dl dl-del">-      StrictMaybe (Script era) -&gt;</span>
+<span class="dl dl-del">-      Decoder s (DecodingTxOut era)</span>
+<span class="dl dl-del">-    fieldsIndef !keysSeen addrF valF datumF scriptF =</span>
+<span class="dl dl-del">-      decodeBreakOr &gt;&gt;= \case</span>
+<span class="dl dl-del">-        True -&gt; fieldsDone keysSeen addrF valF datumF scriptF</span>
+<span class="dl dl-del">-        False -&gt; decodeField keysSeen addrF valF datumF scriptF fieldsIndef</span>
+<span class="dl dl-add">+    fieldStep :: TxOutFieldsAcc era -&gt; Decoder s (TxOutFieldsAcc era)</span>
+<span class="dl dl-add">+    fieldStep (TxOutFieldsAcc keysSeen addrF valF datumF scriptF) =</span>
+<span class="dl dl-add">+      decodeField keysSeen addrF valF datumF scriptF $ \keysSeen&#39; addrF&#39; valF&#39; datumF&#39; scriptF&#39; -&gt;</span>
+<span class="dl dl-add">+        pure (TxOutFieldsAcc keysSeen&#39; addrF&#39; valF&#39; datumF&#39; scriptF&#39;)</span>
+<span class="dl dl-add">+    {-# INLINE fieldStep #-}</span>
+<span class="dl dl-ctx">     decodeField ::</span>
+<span class="dl dl-add">+      forall r.</span>
+<span class="dl dl-ctx">       Word -&gt;</span>
+<span class="dl dl-ctx">       StrictMaybe (Addr, CompactAddr) -&gt;</span>
+<span class="dl dl-ctx">       Value era -&gt;</span>
+<span class="dl dl-hunk">@@ -714,9 +715,9 @@ decodeTxOut decAddr = do</span>
+<span class="dl dl-ctx">         Value era -&gt;</span>
+<span class="dl dl-ctx">         Datum era -&gt;</span>
+<span class="dl dl-ctx">         StrictMaybe (Script era) -&gt;</span>
+<span class="dl dl-del">-        Decoder s (DecodingTxOut era)</span>
+<span class="dl dl-add">+        Decoder s r</span>
+<span class="dl dl-ctx">       ) -&gt;</span>
+<span class="dl dl-del">-      Decoder s (DecodingTxOut era)</span>
+<span class="dl dl-add">+      Decoder s r</span>
+<span class="dl dl-ctx">     decodeField keysSeen addrF valF datumF scriptF kont = do</span>
+<span class="dl dl-ctx">       fieldKey &lt;- decodeWord</span>
+<span class="dl dl-ctx">       case fieldKey of</span></pre></details><details open="" id="f2" class="diff-file"><summary><span class="diff-name">challenges/ledger-cbor/candidate/cardano-ledger-binary/src/Cardano/Ledger/Binary/Decoding/Decoder.hs</span> <span class="diff-stat"><span class="diff-add">+83</span> <span class="diff-del">−11</span></span></summary><pre class="diff"><span class="dl dl-meta">diff --git a/challenges/ledger-cbor/candidate/cardano-ledger-binary/src/Cardano/Ledger/Binary/Decoding/Decoder.hs b/challenges/ledger-cbor/candidate/cardano-ledger-binary/src/Cardano/Ledger/Binary/Decoding/Decoder.hs</span>
+<span class="dl dl-meta">index d79c4e9..2f0a92a 100644</span>
+<span class="dl dl-meta">--- a/challenges/ledger-cbor/candidate/cardano-ledger-binary/src/Cardano/Ledger/Binary/Decoding/Decoder.hs</span>
+<span class="dl dl-meta">+++ b/challenges/ledger-cbor/candidate/cardano-ledger-binary/src/Cardano/Ledger/Binary/Decoding/Decoder.hs</span>
+<span class="dl dl-hunk">@@ -77,6 +77,8 @@ module Cardano.Ledger.Binary.Decoding.Decoder (</span>
+<span class="dl dl-ctx">   decodeStrictSeq,</span>
+<span class="dl dl-ctx">   decodeSetTag,</span>
+<span class="dl dl-ctx">   decodeListLikeWithCount,</span>
+<span class="dl dl-add">+  decodeFoldStateN,</span>
+<span class="dl dl-add">+  decodeFoldStateIndef,</span>
+<span class="dl dl-ctx">   decodeListLikeWithCountT,</span>
+<span class="dl dl-ctx">   decodeSetLikeEnforceNoDuplicates,</span>
+<span class="dl dl-ctx">   decodeNonEmptySetLikeEnforceNoDuplicates,</span>
+<span class="dl dl-hunk">@@ -1192,6 +1194,64 @@ decodeListLikeWithCount decodeLenOrIndef insert decodeElement =</span>
+<span class="dl dl-ctx">                 DOk off&#39;&#39; element -&gt; goIndef (count + 1) (insert element acc) off&#39;&#39;</span>
+<span class="dl dl-ctx"> {-# INLINE decodeListLikeWithCount #-}</span>
+<span class="dl dl-ctx"> </span>
+<span class="dl dl-add">+-- | @decodeFoldStateN n step z@ runs @step@ @n@ times, each time on the state the</span>
+<span class="dl dl-add">+-- previous run produced, starting from @z@: the same as</span>
+<span class="dl dl-add">+--</span>
+<span class="dl dl-add">+-- &gt; go 0 st = pure st</span>
+<span class="dl dl-add">+-- &gt; go k st = step st &gt;&gt;= go (k - 1)</span>
+<span class="dl dl-add">+--</span>
+<span class="dl dl-add">+-- The state is passed on as it is (not forced). The direct form is one loop over</span>
+<span class="dl dl-add">+-- the offset, so a `step` that is inlined here is not rebuilt as a `Decoder` per</span>
+<span class="dl dl-add">+-- iteration.</span>
+<span class="dl dl-add">+decodeFoldStateN :: forall s st. Int -&gt; (st -&gt; Decoder s st) -&gt; st -&gt; Decoder s st</span>
+<span class="dl dl-add">+decodeFoldStateN n0 step z0 =</span>
+<span class="dl dl-add">+  Decoder</span>
+<span class="dl dl-add">+    ( \bsl v -&gt;</span>
+<span class="dl dl-add">+        let goC :: Int -&gt; st -&gt; C.Decoder s st</span>
+<span class="dl dl-add">+            goC 0 st = pure st</span>
+<span class="dl dl-add">+            goC k st = runDecoder (step st) bsl v &gt;&gt;= goC (k - 1)</span>
+<span class="dl dl-add">+         in goC n0 z0</span>
+<span class="dl dl-add">+    )</span>
+<span class="dl dl-add">+    ( \v bs off0 -&gt;</span>
+<span class="dl dl-add">+        let goD :: Int -&gt; st -&gt; Int -&gt; ST s (DRes st)</span>
+<span class="dl dl-add">+            goD 0 st !off = pure (DOk off st)</span>
+<span class="dl dl-add">+            goD k st !off =</span>
+<span class="dl dl-add">+              runDirect (step st) v bs off &gt;&gt;= \case</span>
+<span class="dl dl-add">+                DBail -&gt; pure DBail</span>
+<span class="dl dl-add">+                DOk off&#39; st&#39; -&gt; goD (k - 1) st&#39; off&#39;</span>
+<span class="dl dl-add">+         in goD n0 z0 off0</span>
+<span class="dl dl-add">+    )</span>
+<span class="dl dl-add">+{-# INLINE decodeFoldStateN #-}</span>
+<span class="dl dl-add">+</span>
+<span class="dl dl-add">+-- | @decodeFoldStateIndef step z@ is `decodeFoldStateN` for an indefinite-length</span>
+<span class="dl dl-add">+-- container: before each run of @step@ it reads `decodeBreakOr`, and stops at the</span>
+<span class="dl dl-add">+-- break. The same as</span>
+<span class="dl dl-add">+--</span>
+<span class="dl dl-add">+-- &gt; go st = decodeBreakOr &gt;&gt;= \stop -&gt; if stop then pure st else step st &gt;&gt;= go</span>
+<span class="dl dl-add">+decodeFoldStateIndef :: forall s st. (st -&gt; Decoder s st) -&gt; st -&gt; Decoder s st</span>
+<span class="dl dl-add">+decodeFoldStateIndef step z0 =</span>
+<span class="dl dl-add">+  Decoder</span>
+<span class="dl dl-add">+    ( \bsl v -&gt;</span>
+<span class="dl dl-add">+        let goC :: st -&gt; C.Decoder s st</span>
+<span class="dl dl-add">+            goC st =</span>
+<span class="dl dl-add">+              runDecoder decodeBreakOr bsl v &gt;&gt;= \stop -&gt;</span>
+<span class="dl dl-add">+                if stop then pure st else runDecoder (step st) bsl v &gt;&gt;= goC</span>
+<span class="dl dl-add">+         in goC z0</span>
+<span class="dl dl-add">+    )</span>
+<span class="dl dl-add">+    ( \v bs off0 -&gt;</span>
+<span class="dl dl-add">+        let goD :: st -&gt; Int -&gt; ST s (DRes st)</span>
+<span class="dl dl-add">+            goD st !off =</span>
+<span class="dl dl-add">+              runDirect decodeBreakOr v bs off &gt;&gt;= \case</span>
+<span class="dl dl-add">+                DBail -&gt; pure DBail</span>
+<span class="dl dl-add">+                DOk off1 True -&gt; pure (DOk off1 st)</span>
+<span class="dl dl-add">+                DOk off1 False -&gt;</span>
+<span class="dl dl-add">+                  runDirect (step st) v bs off1 &gt;&gt;= \case</span>
+<span class="dl dl-add">+                    DBail -&gt; pure DBail</span>
+<span class="dl dl-add">+                    DOk off2 st&#39; -&gt; goD st&#39; off2</span>
+<span class="dl dl-add">+         in goD z0 off0</span>
+<span class="dl dl-add">+    )</span>
+<span class="dl dl-add">+{-# INLINE decodeFoldStateIndef #-}</span>
+<span class="dl dl-add">+</span>
+<span class="dl dl-ctx"> decodeListLikeWithCountT ::</span>
+<span class="dl dl-ctx">   forall t s a b.</span>
+<span class="dl dl-ctx">   (MonadTrans t, Monad (t (Decoder s)), Monoid b) =&gt;</span>
+<span class="dl dl-hunk">@@ -1754,25 +1814,37 @@ decodeSequenceLenIndef :: (r -&gt; a -&gt; r) -&gt; r -&gt; (r -&gt; b) -&gt; Decoder s a -&gt; Decod</span>
+<span class="dl dl-ctx"> decodeSequenceLenIndef f z g dec =</span>
+<span class="dl dl-ctx">   Decoder</span>
+<span class="dl dl-ctx">     (\bsl v -&gt; C.decodeSequenceLenIndef f z g (runDecoder dec bsl v))</span>
+<span class="dl dl-del">-    -- cborg&#39;s decodeSequenceLenIndef, step for step, through this module&#39;s primitives</span>
+<span class="dl dl-del">-    (runDirect (go z))</span>
+<span class="dl dl-add">+    -- cborg&#39;s decodeSequenceLenIndef, step for step (break test, element forced,</span>
+<span class="dl dl-add">+    -- accumulator forced on entry, result forced), written as a loop over the</span>
+<span class="dl dl-add">+    -- offset so that no `Decoder` is built per element</span>
+<span class="dl dl-add">+    (\v bs off0 -&gt; go v bs z off0)</span>
+<span class="dl dl-ctx">   where</span>
+<span class="dl dl-del">-    go !acc =</span>
+<span class="dl dl-del">-      decodeBreakOr &gt;&gt;= \stop -&gt;</span>
+<span class="dl dl-del">-        if stop</span>
+<span class="dl dl-del">-          then pure $! g acc</span>
+<span class="dl dl-del">-          else dec &gt;&gt;= \ !x -&gt; go (f acc x)</span>
+<span class="dl dl-add">+    go v bs = loop</span>
+<span class="dl dl-add">+      where</span>
+<span class="dl dl-add">+        loop !acc !off =</span>
+<span class="dl dl-add">+          runDirect decodeBreakOr v bs off &gt;&gt;= \case</span>
+<span class="dl dl-add">+            DBail -&gt; pure DBail</span>
+<span class="dl dl-add">+            DOk off1 True -&gt; let !r = g acc in pure (DOk off1 r)</span>
+<span class="dl dl-add">+            DOk off1 False -&gt;</span>
+<span class="dl dl-add">+              runDirect dec v bs off1 &gt;&gt;= \case</span>
+<span class="dl dl-add">+                DBail -&gt; pure DBail</span>
+<span class="dl dl-add">+                DOk off2 x -&gt; x `seq` loop (f acc x) off2</span>
+<span class="dl dl-ctx"> {-# INLINE decodeSequenceLenIndef #-}</span>
+<span class="dl dl-ctx"> </span>
+<span class="dl dl-ctx"> decodeSequenceLenN :: (r -&gt; a -&gt; r) -&gt; r -&gt; (r -&gt; b) -&gt; Int -&gt; Decoder s a -&gt; Decoder s b</span>
+<span class="dl dl-ctx"> decodeSequenceLenN f z g c dec =</span>
+<span class="dl dl-ctx">   Decoder</span>
+<span class="dl dl-ctx">     (\bsl v -&gt; C.decodeSequenceLenN f z g c (runDecoder dec bsl v))</span>
+<span class="dl dl-del">-    -- cborg&#39;s decodeSequenceLenN, step for step</span>
+<span class="dl dl-del">-    (runDirect (go z c))</span>
+<span class="dl dl-add">+    -- cborg&#39;s decodeSequenceLenN, step for step, written as a loop over the offset</span>
+<span class="dl dl-add">+    (\v bs off0 -&gt; go v bs z c off0)</span>
+<span class="dl dl-ctx">   where</span>
+<span class="dl dl-del">-    go !acc 0 = pure $! g acc</span>
+<span class="dl dl-del">-    go !acc n = dec &gt;&gt;= \ !x -&gt; go (f acc x) (n - 1 :: Int)</span>
+<span class="dl dl-add">+    go v bs = loop</span>
+<span class="dl dl-add">+      where</span>
+<span class="dl dl-add">+        loop !acc 0 !off = let !r = g acc in pure (DOk off r)</span>
+<span class="dl dl-add">+        loop !acc n !off =</span>
+<span class="dl dl-add">+          runDirect dec v bs off &gt;&gt;= \case</span>
+<span class="dl dl-add">+            DBail -&gt; pure DBail</span>
+<span class="dl dl-add">+            DOk off1 x -&gt; x `seq` loop (f acc x) (n - 1 :: Int) off1</span>
+<span class="dl dl-ctx"> {-# INLINE decodeSequenceLenN #-}</span>
+<span class="dl dl-ctx"> </span>
+<span class="dl dl-ctx"> decodeSimple :: Decoder s Word8</span></pre></details><details open="" id="f3" class="diff-file"><summary><span class="diff-name">challenges/ledger-cbor/candidate/cardano-ledger-conway/src/Cardano/Ledger/Conway/TxBody.hs</span> <span class="diff-stat"><span class="diff-add">+14</span> <span class="diff-del">−14</span></span></summary><pre class="diff"><span class="dl dl-meta">diff --git a/challenges/ledger-cbor/candidate/cardano-ledger-conway/src/Cardano/Ledger/Conway/TxBody.hs b/challenges/ledger-cbor/candidate/cardano-ledger-conway/src/Cardano/Ledger/Conway/TxBody.hs</span>
+<span class="dl dl-meta">index 2037000..d509647 100644</span>
+<span class="dl dl-meta">--- a/challenges/ledger-cbor/candidate/cardano-ledger-conway/src/Cardano/Ledger/Conway/TxBody.hs</span>
+<span class="dl dl-meta">+++ b/challenges/ledger-cbor/candidate/cardano-ledger-conway/src/Cardano/Ledger/Conway/TxBody.hs</span>
+<span class="dl dl-hunk">@@ -66,7 +66,8 @@ import Cardano.Ledger.Binary (</span>
+<span class="dl dl-ctx">   EncCBOR (..),</span>
+<span class="dl dl-ctx">   Sized (..),</span>
+<span class="dl dl-ctx">   ToCBOR (..),</span>
+<span class="dl dl-del">-  decodeBreakOr,</span>
+<span class="dl dl-add">+  decodeFoldStateIndef,</span>
+<span class="dl dl-add">+  decodeFoldStateN,</span>
+<span class="dl dl-ctx">   decodeMapLenOrIndef,</span>
+<span class="dl dl-ctx">   decodeWord,</span>
+<span class="dl dl-ctx">   mkSized,</span>
+<span class="dl dl-hunk">@@ -197,21 +198,20 @@ instance Typeable l =&gt; DecCBOR (ConwayTxBodyRaw l ConwayEra) where</span>
+<span class="dl dl-ctx"> decodeConwayTxBodyRaw :: Decoder s (ConwayTxBodyRaw TopTx ConwayEra)</span>
+<span class="dl dl-ctx"> decodeConwayTxBodyRaw =</span>
+<span class="dl dl-ctx">   decodeMapLenOrIndef &gt;&gt;= \case</span>
+<span class="dl dl-del">-    Just len -&gt; decodeConwayTxBodyRawDefinite len basicConwayTxBodyRaw 0</span>
+<span class="dl dl-del">-    Nothing -&gt; decodeConwayTxBodyRawIndefinite basicConwayTxBodyRaw 0</span>
+<span class="dl dl-add">+    Just len -&gt; decodeFoldStateN len decodeConwayTxBodyRawStep accStart &gt;&gt;= accFinish</span>
+<span class="dl dl-add">+    Nothing -&gt; decodeFoldStateIndef decodeConwayTxBodyRawStep accStart &gt;&gt;= accFinish</span>
+<span class="dl dl-add">+  where</span>
+<span class="dl dl-add">+    accStart = ConwayTxBodyRawAcc basicConwayTxBodyRaw 0</span>
+<span class="dl dl-add">+    accFinish (ConwayTxBodyRawAcc tx seenKeys) = finishConwayTxBodyRaw tx seenKeys</span>
+<span class="dl dl-ctx"> </span>
+<span class="dl dl-del">-decodeConwayTxBodyRawDefinite ::</span>
+<span class="dl dl-del">-  Int -&gt; ConwayTxBodyRaw TopTx ConwayEra -&gt; Word64 -&gt; Decoder s (ConwayTxBodyRaw TopTx ConwayEra)</span>
+<span class="dl dl-del">-decodeConwayTxBodyRawDefinite 0 tx seenKeys = finishConwayTxBodyRaw tx seenKeys</span>
+<span class="dl dl-del">-decodeConwayTxBodyRawDefinite remaining tx seenKeys =</span>
+<span class="dl dl-del">-  decodeConwayTxBodyRawField tx seenKeys (decodeConwayTxBodyRawDefinite (remaining - 1))</span>
+<span class="dl dl-add">+-- | The body decoded so far (rebuilt lazily, one update per key) and the keys seen.</span>
+<span class="dl dl-add">+data ConwayTxBodyRawAcc = ConwayTxBodyRawAcc (ConwayTxBodyRaw TopTx ConwayEra) !Word64</span>
+<span class="dl dl-ctx"> </span>
+<span class="dl dl-del">-decodeConwayTxBodyRawIndefinite ::</span>
+<span class="dl dl-del">-  ConwayTxBodyRaw TopTx ConwayEra -&gt; Word64 -&gt; Decoder s (ConwayTxBodyRaw TopTx ConwayEra)</span>
+<span class="dl dl-del">-decodeConwayTxBodyRawIndefinite tx seenKeys =</span>
+<span class="dl dl-del">-  decodeBreakOr &gt;&gt;= \case</span>
+<span class="dl dl-del">-    True -&gt; finishConwayTxBodyRaw tx seenKeys</span>
+<span class="dl dl-del">-    False -&gt; decodeConwayTxBodyRawField tx seenKeys decodeConwayTxBodyRawIndefinite</span>
+<span class="dl dl-add">+-- | One key and its value: a step of the map loop.</span>
+<span class="dl dl-add">+decodeConwayTxBodyRawStep :: ConwayTxBodyRawAcc -&gt; Decoder s ConwayTxBodyRawAcc</span>
+<span class="dl dl-add">+decodeConwayTxBodyRawStep (ConwayTxBodyRawAcc tx seenKeys) =</span>
+<span class="dl dl-add">+  decodeConwayTxBodyRawField tx seenKeys (\tx&#39; seenKeys&#39; -&gt; pure (ConwayTxBodyRawAcc tx&#39; seenKeys&#39;))</span>
+<span class="dl dl-add">+{-# INLINE decodeConwayTxBodyRawStep #-}</span>
+<span class="dl dl-ctx"> </span>
+<span class="dl dl-ctx"> -- | Force the record (as @(!v, used) &lt;- ...@ does in &#39;decodeSparse&#39;) and then check that</span>
+<span class="dl dl-ctx"> -- the required keys 0 (inputs), 1 (outputs) and 2 (fee) were all present.</span></pre></details></section></main><footer class="site-footer"><p>Generated <time datetime="2026-12-05T09:02:48Z">2026-12-05T09:02:48Z</time>.</p></footer></body></html>

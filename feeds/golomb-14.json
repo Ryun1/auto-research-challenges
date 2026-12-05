@@ -29,8 +29,8 @@
   ],
   "challenge": "golomb-14",
   "feed_schema_version": 1,
-  "fetched_at": "2026-12-05T08:58:18Z",
-  "generated_at": "2026-12-05T08:58:18Z",
+  "fetched_at": "2026-12-05T09:02:48Z",
+  "generated_at": "2026-12-05T09:02:48Z",
   "policy": {
     "allowed_paths": [
       "challenges/golomb-14/candidate/**"

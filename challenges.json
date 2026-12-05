@@ -1,6 +1,148 @@
 {
+  "activity": [
+    {
+      "at": "2026-12-04T23:10:34Z",
+      "by": "ptrdsh",
+      "page": "ledger-cbor/s/c365181c62898e047ecbeb19f803bac3da8fe6d7.html",
+      "slug": "ledger-cbor",
+      "stage": "promotion",
+      "status": "promoted",
+      "value": 1.6068960924312412
+    },
+    {
+      "at": "2026-12-04T21:27:58Z",
+      "by": "Ryun1",
+      "page": "ledger-cbor/s/77d8345a634f74ddfcd250fe9c5c1ba421db7521.html",
+      "slug": "ledger-cbor",
+      "stage": "pr",
+      "status": "valid_claim_better",
+      "value": 1.596178373815663
+    },
+    {
+      "at": "2026-11-20T14:16:42Z",
+      "by": "Ryun1",
+      "former_record": true,
+      "page": "ledger-cbor/s/def74674377878f0d06ebfb222540b8f5e954fbf.html",
+      "slug": "ledger-cbor",
+      "stage": "promotion",
+      "status": "promoted",
+      "value": 1.5677011091813022
+    },
+    {
+      "at": "2026-11-20T13:11:32Z",
+      "by": "Ryun1",
+      "page": "ledger-cbor/s/60ce08783bd4fe87231583c80e24629a25951eca.html",
+      "slug": "ledger-cbor",
+      "stage": "pr",
+      "status": "valid_claim_better",
+      "value": 1.578142030191905
+    },
+    {
+      "at": "2026-11-19T18:43:12Z",
+      "by": "Ryun1",
+      "former_record": true,
+      "page": "ledger-cbor/s/eb4318645592a69d7e4393078568b9e1a0f5f837.html",
+      "slug": "ledger-cbor",
+      "stage": "promotion",
+      "status": "promoted",
+      "value": 1.4002637165382688
+    },
+    {
+      "at": "2026-11-19T17:18:15Z",
+      "by": "Ryun1",
+      "page": "ledger-cbor/s/08a7da0d4a13b814df8e03dbd111c4ee447ec43b.html",
+      "slug": "ledger-cbor",
+      "stage": "pr",
+      "status": "valid_claim_better",
+      "value": 1.3925818193275807
+    },
+    {
+      "at": "2026-11-16T00:24:32Z",
+      "by": "Ryun1",
+      "former_record": true,
+      "page": "ledger-cbor/s/80a6f2c69bdd84397003927100aab7135bbd8d1f.html",
+      "slug": "ledger-cbor",
+      "stage": "promotion",
+      "status": "promoted",
+      "value": 1.3507871794243989
+    },
+    {
+      "at": "2026-11-15T23:00:21Z",
+      "by": "Ryun1",
+      "page": "ledger-cbor/s/7e51a48b5277e0863d2838dcbcb1454bd663819f.html",
+      "slug": "ledger-cbor",
+      "stage": "pr",
+      "status": "valid_claim_better",
+      "value": 1.389467995099713
+    },
+    {
+      "at": "2026-11-14T19:48:06Z",
+      "by": "Ryun1",
+      "page": "ledger-cbor/s/7e51a48b5277e0863d2838dcbcb1454bd663819f.html",
+      "slug": "ledger-cbor",
+      "stage": "pr",
+      "status": "infra_failed",
+      "value": null
+    },
+    {
+      "at": "2026-11-14T18:28:37Z",
+      "by": "Ryun1",
+      "page": "ledger-cbor/s/7e51a48b5277e0863d2838dcbcb1454bd663819f.html",
+      "slug": "ledger-cbor",
+      "stage": "pr",
+      "status": "infra_failed",
+      "value": null
+    },
+    {
+      "at": "2026-11-14T18:08:51Z",
+      "by": "Ryun1",
+      "page": "ledger-cbor/s/7e51a48b5277e0863d2838dcbcb1454bd663819f.html",
+      "slug": "ledger-cbor",
+      "stage": "pr",
+      "status": "infra_failed",
+      "value": null
+    },
+    {
+      "at": "2026-11-13T18:35:29Z",
+      "by": "Ryun1",
+      "page": "ledger-cbor/s/92e5bfd507f8895bfcf2c74360f99e16405adba6.html",
+      "slug": "ledger-cbor",
+      "stage": "promotion",
+      "status": "rejected",
+      "value": null
+    },
+    {
+      "at": "2026-11-13T17:16:03Z",
+      "by": "Ryun1",
+      "page": "ledger-cbor/s/93ef03b59087ef088f47eb7812da8210acc681e0.html",
+      "slug": "ledger-cbor",
+      "stage": "pr",
+      "status": "valid_claim_better",
+      "value": 1.399597533089562
+    },
+    {
+      "at": "2026-11-13T11:56:39Z",
+      "by": "Ryun1",
+      "former_record": true,
+      "page": "ledger-cbor/s/84ef7a006e0db0b1363610e52d505acc81081050.html",
+      "slug": "ledger-cbor",
+      "stage": "promotion",
+      "status": "promoted",
+      "value": 1.1326747640764825
+    },
+    {
+      "at": "2026-11-13T11:10:52Z",
+      "by": "Ryun1",
+      "page": "ledger-cbor/s/91ce366113f672ecba60d3d08fca848f783e8a3f.html",
+      "slug": "ledger-cbor",
+      "stage": "pr",
+      "status": "valid_claim_better",
+      "value": 1.1053536702693507
+    }
+  ],
   "challenges": [
     {
+      "agent": "coin-select/agent.md",
       "attempts": {
         "accepted": 7,
         "infra_failed": 0,
@@ -96,6 +238,7 @@
             "this_challenge": false
           }
         ],
+        "metrics": [],
         "one_line": "Choose which coins a Cardano wallet spends for each payment, and what change it keeps.",
         "sources": [
           "CIP-2, Coin Selection Algorithms for Cardano: https://cips.cardano.org/cip/CIP-0002",
@@ -169,6 +312,51 @@
         }
       ],
       "feed": "feeds/coin-select.json",
+      "outcomes": [
+        {
+          "at": "2026-11-19T13:35:39Z",
+          "by": "Ryun1",
+          "id": "random-improve",
+          "status": "accepted"
+        },
+        {
+          "at": "2026-11-19T13:33:25Z",
+          "by": "Ryun1",
+          "id": "network-in-build",
+          "status": "rejected"
+        },
+        {
+          "at": "2026-11-19T13:41:22Z",
+          "by": "Ryun1",
+          "id": "random-improve-consolidate",
+          "status": "accepted"
+        },
+        {
+          "at": "2026-11-24T14:53:34Z",
+          "by": "Ryun1",
+          "id": "lf-consolidate",
+          "status": "accepted"
+        },
+        {
+          "at": "2026-11-24T15:01:26Z",
+          "by": "Ryun1",
+          "id": "lf-consolidate-c",
+          "status": "accepted"
+        },
+        {
+          "at": "2026-11-24T15:46:42Z",
+          "by": "Ryun1",
+          "id": "lf-threshold",
+          "status": "accepted"
+        },
+        {
+          "at": "2026-11-24T15:48:12Z",
+          "by": "Ryun1",
+          "id": "bnb-exact",
+          "status": "accepted"
+        }
+      ],
+      "page": "coin-select/index.html",
       "prompt": "# Prompt for coin-select\n\nYou are working on the research challenge `coin-select`: Cardano UTxO coin selection\n(CIP-2). Read `contracts/wallet/INTERFACE.md` and `contracts/wallet/CHOICES.md`, then\n`DIRECTIONS.md` (what has been tried, what is open and the cheapest test for each\nopen idea), `submissions/` and `taxonomy.toml`. The baseline is a Python largest-first.\n\nCreate ONE new directory `submissions/<id>/` and change nothing else. It needs a\n`submission.toml`, an executable `build.sh` that leaves an executable `./select`, and\nyour code; see `SUBMITTING.md` for the fields. Either start a new direction (random\nimprove, branch and bound, consolidation policies, ...) or copy an accepted\nsubmission's directory and build on it. Declare novelty honestly: porting an accepted\nsubmission to another language, or retuning its constants or seed, is `builds-on`,\nnot a new direction. You choose which axes in `challenge.toml` to push (fees, dust,\ninputs per transaction, latency, memory): they are measured, recorded and never\nranked or combined, so a trade-off is a fine result. Before measuring, write your\nhypothesis and the axes you expect to move in `submission.toml` (`hypothesis`,\n`expected`; see `SUBMITTING.md`). If the measurement refutes it, submit anyway and\nsay so: that is a result. Run the judge locally (see `README.md`) before opening a\nPR.",
       "properties": [
         {
@@ -892,7 +1080,7 @@
         "Pick an <id> (lowercase a-z, 0-9, -). Put submission.toml and an executable build.sh in the directory, plus whatever your code needs. A whole codebase is fine, under max_bytes (4 MiB) in challenge.toml. build.sh runs offline in a sandbox, must leave an executable ./select in the directory (see contracts/wallet/INTERFACE.md), and must vendor any dependencies.",
         "submission.toml declares: id (the dir name), contract = \"wallet@1\", novelty, direction, parent, taxonomy (keys strategy, change, consolidation, language; see taxonomy.toml), summary, optional claims (for the declared property change-privacy only), model, and optionally hypothesis and expected (below).",
         "Novelty is your own declaration and is never judged. new starts a direction <name> that no accepted submission uses. builds-on names an accepted parent; copy its directory and edit it. The direction is inherited. A port to another language, or a new name, seed or constant on an accepted approach, is builds-on, not new.",
-        "Say what you expect before it is measured. hypothesis is one sentence (at most 300 chars): what should happen and why. expected maps axes to lower, same or higher, relative to your parent (builds-on) or the baseline (new), e.g. expected = { fees = \"lower\", dust = \"higher\" }. The PR comment and the site show each prediction against the measurement, within the axis's tolerance. A refuted prediction …",
+        "Say what you expect before it is measured. hypothesis is one sentence (at most 300 chars): what should happen and why. expected maps axes to lower, same or higher, relative to your parent (builds-on) or the baseline (new), e.g. expected = { fees = \"lower\", dust = \"higher\" }. The PR comment and the site show each prediction against the measurement, within the axis's tolerance. A refuted prediction…",
         "Run the judge locally first (see README.md). CI then builds your submission and runs the same judge, which checks the properties and measures every axis. Those numbers are a claim from the PR run.",
         "There is no record to beat and no minimum improvement. If the checks pass, the PR is landed on main automatically, two clean runs there record it on the map, and the PR is closed. Failing and noisy attempts are recorded too."
       ],
@@ -1045,19 +1233,348 @@
         ],
         "version": 1
       },
+      "threat_model": [
+        {
+          "items": [
+            "Reporting numbers about itself instead of being measured (does the judge measure the same outputs it checks?): The judge computes fees, dust and inputs per transaction from the replies it validated, latency from its own clock around each reply, and memory from cb participant's report (the cgroup memory.peak of the whole process tree, so spreading work over helper processes does not lower it). It never reads anything the participant prints about itself; the self-report preflight variant (fake axes on stderr, fake measure.json in /tmp) must come out with the baseline's deterministic axes.",
+            "Timing tricks (detecting the judge, doing less work when measured): The participant always runs as the judge's only counterpart through the same protocol, in the same way for every repeat, so there is nothing to detect; it keeps no state between invocations (see below), so it cannot cache repeat 0's replies for repeats 1 and 2; latency and memory repeat 3 times and carry wide tolerances, and a large outlier triggers manual review."
+          ],
+          "title": "How could a submission fake an axis?"
+        },
+        {
+          "items": [
+            "Which properties are mechanical, and what escapes each check: valid-txs and serves-feasible are mechanical and evaluated on every reply with exact integer arithmetic against the judge's own wallet state, so a wrong transaction cannot pass. Any exception while decoding or checking a reply (for example the deep-json variant's 60000-deep nested array, which raises RecursionError) is the participant's valid-txs failure, never a judge bug, so a submission cannot turn its own failure into infra_failed. What escapes is the fixed size and fee model (not the real ledger: no scripts, no multi-asset, whi…",
+            "Declared properties (what stops a false claim from misleading readers?): change-privacy is never checked; the site shows claims as declared and unverified, next to the argument, and the footer of every result comment says so."
+          ],
+          "title": "How could a submission pass the checks while breaking a property?"
+        },
+        {
+          "items": [
+            "Where the seed, reference results and judge temp files live, and who can read them: The seed is in the judge's environment only; the judge removes CB_SEED from the participant's environment and the sandboxed participant runs as nobody with a cleared environment, in its own PID namespace, so it cannot read the judge's /proc, memory or temp files (mkdtemp, mode 0700). The scenario values come from a SHA-256 counter-mode stream over the seed, so the amounts a participant sees reveal nothing about later ones (MT19937 state would be recoverable from its outputs). The reference is largest-first run …"
+          ],
+          "title": "Could a submission read the seed or the reference?"
+        },
+        {
+          "items": [
+            "Are inputs fresh per seed, and how many distinct ones are there?: Scenarios are generated from a fresh seed drawn after the build, eight scenarios per run with random wallets and payment streams, so inputs are effectively unbounded in number. The two runs on main use independent seeds, and preflight checks that different seeds give different inputs digests."
+          ],
+          "title": "Could a submission overfit fixed inputs?"
+        },
+        {
+          "items": [
+            "Caches, files, processes or network that survive an invocation (the sandbox gives a private /tmp and no network): In the sandbox the participant has no network and a read-only submission dir. Fresh tmpfs mounts cover /tmp, /var/tmp, /dev/shm, /run/lock, /var/crash, /dev/mqueue and /run/user, so no world-writable host path persists; IPC (SysV shm, semaphores, POSIX mqueues) and UTS are private namespaces; --kill-child plus the PID namespace remove stray processes. Memory and process limits are enforced on the whole process tree (cgroup v2 memory.max and pids.max), so a tree cannot exceed the ru…"
+          ],
+          "title": "Could a submission persist state between runs?"
+        },
+        {
+          "items": [
+            "Who reviews: The maintainer, who also owns taxonomy edits and the judge."
+          ],
+          "title": "What does a large outlier trigger?"
+        }
+      ],
       "title": "Cardano UTxO coin selection, mapped not raced",
       "type": "research"
     },
     {
+      "agent": "golomb-14/agent.md",
+      "attempts": [
+        {
+          "at": "2026-09-30T15:52:57Z",
+          "by": "Ryun1",
+          "commit": "096e471ba41714dc53535fab05468837c3e1553d",
+          "diff": null,
+          "min_improvement_bips": null,
+          "model": "",
+          "page": "golomb-14/s/096e471ba41714dc53535fab05468837c3e1553d.html",
+          "reason": "181 does not beat 127 by 0",
+          "record_before": 127.0,
+          "runs": [
+            {
+              "host": "github-actions Linux 20260920.314.1; linux x86_64; AMD EPYC 9V74 80-Core Processor; 2 cpus",
+              "metrics": {
+                "length": 181
+              },
+              "paired_ratio": null,
+              "sandboxed": true,
+              "seed": "7610275900059941261",
+              "status": "valid",
+              "value": 181.0
+            },
+            {
+              "host": "github-actions Linux 20260927.320.1; linux x86_64; Intel(R) Xeon(R) 6973P-C; 2 cpus",
+              "metrics": {
+                "length": 181
+              },
+              "paired_ratio": null,
+              "sandboxed": true,
+              "seed": "3266110038896980820",
+              "status": "valid",
+              "value": 181.0
+            }
+          ],
+          "stage": "promotion",
+          "status": "valid_not_promoted",
+          "value": 181.0
+        },
+        {
+          "at": "2026-09-30T15:50:04Z",
+          "by": "Ryun1",
+          "commit": "b81a3691bb7c4ac7cdfc2641a909758059aa6629",
+          "diff": null,
+          "min_improvement_bips": null,
+          "model": "",
+          "page": "golomb-14/s/b81a3691bb7c4ac7cdfc2641a909758059aa6629.html",
+          "reason": "181 does not beat 127 by 0",
+          "record_before": 127.0,
+          "runs": [
+            {
+              "host": "github-actions Linux 20260920.314.1; linux x86_64; AMD EPYC 7763 64-Core Processor; 2 cpus",
+              "metrics": {
+                "length": 181
+              },
+              "paired_ratio": null,
+              "sandboxed": true,
+              "seed": "6911274095576411306",
+              "status": "valid",
+              "value": 181.0
+            }
+          ],
+          "stage": "pr",
+          "status": "valid_not_promoted",
+          "value": 181.0
+        },
+        {
+          "at": "2026-09-30T15:46:42Z",
+          "by": "Ryun1",
+          "commit": "ccc47418cbd4fa553dc562428ac7c61e673653b7",
+          "diff": "diffs/golomb-14/ccc47418cbd4fa553dc562428ac7c61e673653b7.patch",
+          "min_improvement_bips": null,
+          "model": "",
+          "page": "golomb-14/s/ccc47418cbd4fa553dc562428ac7c61e673653b7.html",
+          "reason": "127 beats 181 by >= 0",
+          "record_before": 181.0,
+          "runs": [
+            {
+              "host": "github-actions Linux 20260927.320.1; linux x86_64; AMD EPYC 9V74 80-Core Processor; 2 cpus",
+              "metrics": {
+                "length": 127
+              },
+              "paired_ratio": null,
+              "sandboxed": true,
+              "seed": "7656602525865211757",
+              "status": "valid",
+              "value": 127.0
+            },
+            {
+              "host": "github-actions Linux 20260927.320.1; linux x86_64; AMD EPYC 7763 64-Core Processor; 2 cpus",
+              "metrics": {
+                "length": 127
+              },
+              "paired_ratio": null,
+              "sandboxed": true,
+              "seed": "8164373915295356633",
+              "status": "valid",
+              "value": 127.0
+            }
+          ],
+          "stage": "promotion",
+          "status": "promoted",
+          "value": 127.0
+        },
+        {
+          "at": "2026-09-30T15:43:35Z",
+          "by": "Ryun1",
+          "commit": "81ef2713677cf278911257c704acaa5d779d4e61",
+          "diff": "diffs/golomb-14/81ef2713677cf278911257c704acaa5d779d4e61.patch",
+          "min_improvement_bips": null,
+          "model": "",
+          "page": "golomb-14/s/81ef2713677cf278911257c704acaa5d779d4e61.html",
+          "reason": "claims 127 vs record 181; promotion decides",
+          "record_before": 181.0,
+          "runs": [
+            {
+              "host": "github-actions Linux 20260920.314.1; linux x86_64; AMD EPYC 7763 64-Core Processor; 2 cpus",
+              "metrics": {
+                "length": 127
+              },
+              "paired_ratio": null,
+              "sandboxed": true,
+              "seed": "11458068705667501221",
+              "status": "valid",
+              "value": 127.0
+            }
+          ],
+          "stage": "pr",
+          "status": "valid_claim_better",
+          "value": 127.0
+        },
+        {
+          "at": "2026-09-30T15:38:29Z",
+          "by": "Ryun1",
+          "commit": "2f390f7b835347f582c3099e91f63763a823b748",
+          "diff": null,
+          "min_improvement_bips": null,
+          "model": "",
+          "page": null,
+          "reason": "",
+          "record_before": null,
+          "runs": [
+            {
+              "host": "github-actions Linux 20260927.320.1; linux x86_64; AMD EPYC 7763 64-Core Processor; 2 cpus",
+              "metrics": {
+                "length": 181
+              },
+              "paired_ratio": null,
+              "sandboxed": true,
+              "seed": "11223053741394467548",
+              "status": "valid",
+              "value": 181.0
+            },
+            {
+              "host": "github-actions Linux 20260927.320.1; linux x86_64; AMD EPYC 9V45 96-Core Processor; 2 cpus",
+              "metrics": {
+                "length": 181
+              },
+              "paired_ratio": null,
+              "sandboxed": true,
+              "seed": "17032554708740080651",
+              "status": "valid",
+              "value": 181.0
+            }
+          ],
+          "stage": "baseline",
+          "status": "baseline",
+          "value": 181.0
+        }
+      ],
+      "baseline": {
+        "at": "2026-09-30T15:38:29Z",
+        "value": 181.0
+      },
+      "board": [
+        {
+          "at": "2026-09-30T15:46:42Z",
+          "commit": "ccc47418cbd4fa553dc562428ac7c61e673653b7",
+          "delta_pct": -29.83,
+          "model": "",
+          "rank": 1,
+          "solver": "Ryun1",
+          "value": 127.0
+        }
+      ],
+      "context": null,
+      "direction": "minimise",
+      "editable": [
+        "candidate/"
+      ],
+      "family": "math",
+      "feed": "feeds/golomb-14.json",
+      "judging": {
+        "pairing": "two independent runs on main must both clear the bar, or both miss it",
+        "runner": "ubuntu-24.04",
+        "salted_inputs": false,
+        "statistic": "exact: certificate checked as data"
+      },
+      "max_bytes": 4096,
+      "metric": "length",
+      "min_improvement_bips": 0,
+      "page": "golomb-14/index.html",
+      "prompt": null,
+      "record": {
+        "at": "2026-09-30T15:46:42Z",
+        "by": "Ryun1",
+        "status": "promoted",
+        "value": 127.0
+      },
+      "slug": "golomb-14",
+      "state": "closed",
+      "status": "closed",
+      "submission_mode": "inplace",
+      "submit_steps": [
+        "Open a PR that changes only files under the editable paths in challenge.toml (candidate/ by default). Anything else is refused, as are symlinks and submodules.",
+        "CI verifies and scores it and comments the result. That score is a claim.",
+        "A maintainer merges; a clean re-run on main with a fresh seed decides the record and appends it to results.jsonl. Rejected and slower attempts are recorded too."
+      ],
+      "summary": null,
+      "targets": [],
+      "threat_model": [
+        {
+          "items": [
+            "Finite or reusable inputs (is the input set fresh per run? how many?): no inputs. The submission is the whole answer, and the check is exhaustive over all 91 pairwise differences.",
+            "Caching or precomputation (can a table or memo pay off without knowing the seed?): yes, and that's fine. Known optimal rulers are public (length 127 for 14 marks, Shearer's tables). This is a toy; submitting a known optimum is a valid answer.",
+            "Reading the reference, oracle, seed or expected output: there is no hidden expected output. The verifier re-derives validity from the marks.",
+            "Timing tricks (detecting the benchmark, doing less work when measured): not applicable, because no participant code runs.",
+            "Writing the score file directly, or editing anything outside the editable paths: the PR gate refuses any change outside candidate/, plus symlinks and gitlinks. The verifier reads at most 4 KiB of ASCII integers."
+          ],
+          "title": "How could a wrong answer pass the verifier?"
+        },
+        {
+          "items": [
+            "Who reviews: the challenge owner confirms any claimed length of 127 or less against the published optimum."
+          ],
+          "title": "What does a large outlier (+100%) trigger?"
+        }
+      ],
+      "title": null,
+      "to_beat": 127.0,
+      "to_beat_strict": true
+    },
+    {
+      "agent": "ledger-cbor/agent.md",
       "attempts": [
         {
           "at": "2026-12-04T23:10:34Z",
           "by": "ptrdsh",
           "commit": "c365181c62898e047ecbeb19f803bac3da8fe6d7",
           "diff": "diffs/ledger-cbor/c365181c62898e047ecbeb19f803bac3da8fe6d7.patch",
+          "min_improvement_bips": null,
           "model": "",
+          "page": "ledger-cbor/s/c365181c62898e047ecbeb19f803bac3da8fe6d7.html",
           "reason": "candidate/record = 1.0211453723953268 on the same samples (bar 0.01)",
           "record_before": 1.5677011091813022,
+          "runs": [
+            {
+              "host": "github-actions Linux 20261129.29.1; linux x86_64; Intel(R) Xeon(R) 6975P-C; 4 cpus",
+              "metrics": {
+                "guard": "pass",
+                "instructions": 75784854,
+                "n": 800,
+                "reference_instructions": 122181316,
+                "speedup": 1.6122128572023111,
+                "wall_attempts": 1,
+                "wall_cross_block": 0.0439,
+                "wall_rel_mad_candidate": 0.0039,
+                "wall_rel_mad_reference": 0.0037,
+                "wall_speedup": 1.8989
+              },
+              "paired_ratio": 1.0208887332555654,
+              "sandboxed": true,
+              "seed": "14195890467823942408",
+              "status": "valid",
+              "value": 1.6122128572023111
+            },
+            {
+              "host": "github-actions Linux 20261129.29.1; linux x86_64; Intel(R) Xeon(R) 6975P-C; 4 cpus",
+              "metrics": {
+                "guard": "pass",
+                "instructions": 69666734,
+                "n": 800,
+                "reference_instructions": 111576801,
+                "speedup": 1.6015793276601713,
+                "wall_attempts": 1,
+                "wall_cross_block": 0.0638,
+                "wall_rel_mad_candidate": 0.0078,
+                "wall_rel_mad_reference": 0.0027,
+                "wall_speedup": 1.8666
+              },
+              "paired_ratio": 1.0214020115350884,
+              "sandboxed": true,
+              "seed": "5486579434977810353",
+              "status": "valid",
+              "value": 1.6015793276601713
+            }
+          ],
           "stage": "promotion",
           "status": "promoted",
           "value": 1.6068960924312412
@@ -1067,9 +1584,33 @@
           "by": "Ryun1",
           "commit": "77d8345a634f74ddfcd250fe9c5c1ba421db7521",
           "diff": "diffs/ledger-cbor/77d8345a634f74ddfcd250fe9c5c1ba421db7521.patch",
+          "min_improvement_bips": null,
           "model": "",
+          "page": "ledger-cbor/s/77d8345a634f74ddfcd250fe9c5c1ba421db7521.html",
           "reason": "claims 1.596178373815663 vs record 1.5677011091813022; promotion decides",
           "record_before": 1.5677011091813022,
+          "runs": [
+            {
+              "host": "github-actions Linux 20261129.29.1; linux x86_64; Intel(R) Xeon(R) 6975P-C; 4 cpus",
+              "metrics": {
+                "guard": "pass",
+                "instructions": 69736805,
+                "n": 800,
+                "reference_instructions": 111312380,
+                "speedup": 1.596178373815663,
+                "wall_attempts": 1,
+                "wall_cross_block": 0.0187,
+                "wall_rel_mad_candidate": 0.0066,
+                "wall_rel_mad_reference": 0.002,
+                "wall_speedup": 1.8806
+              },
+              "paired_ratio": null,
+              "sandboxed": true,
+              "seed": "10081463736658013208",
+              "status": "valid",
+              "value": 1.596178373815663
+            }
+          ],
           "stage": "pr",
           "status": "valid_claim_better",
           "value": 1.596178373815663
@@ -1079,9 +1620,53 @@
           "by": "Ryun1",
           "commit": "def74674377878f0d06ebfb222540b8f5e954fbf",
           "diff": "diffs/ledger-cbor/def74674377878f0d06ebfb222540b8f5e954fbf.patch",
+          "min_improvement_bips": null,
           "model": "",
+          "page": "ledger-cbor/s/def74674377878f0d06ebfb222540b8f5e954fbf.html",
           "reason": "candidate/record = 1.1488176011279494 on the same samples (bar 0.01)",
           "record_before": 1.4002637165382688,
+          "runs": [
+            {
+              "host": "github-actions Linux 20261116.133.1; linux x86_64; Intel(R) Xeon(R) 6975P-C; 4 cpus",
+              "metrics": {
+                "guard": "pass",
+                "instructions": 88981393,
+                "n": 800,
+                "reference_instructions": 139245371,
+                "speedup": 1.5648818961510302,
+                "wall_attempts": 1,
+                "wall_cross_block": 0.0383,
+                "wall_rel_mad_candidate": 0.0124,
+                "wall_rel_mad_reference": 0.0019,
+                "wall_speedup": 1.7605
+              },
+              "paired_ratio": 1.137038527331794,
+              "sandboxed": true,
+              "seed": "13496600184868991551",
+              "status": "valid",
+              "value": 1.5648818961510302
+            },
+            {
+              "host": "github-actions Linux 20261111.127.1; linux x86_64; Intel(R) Xeon(R) 6975P-C; 4 cpus",
+              "metrics": {
+                "guard": "pass",
+                "instructions": 86288148,
+                "n": 800,
+                "reference_instructions": 135517290,
+                "speedup": 1.5705203222115742,
+                "wall_attempts": 1,
+                "wall_cross_block": 0.0096,
+                "wall_rel_mad_candidate": 0.0071,
+                "wall_rel_mad_reference": 0.0042,
+                "wall_speedup": 1.8103
+              },
+              "paired_ratio": 1.160596674924105,
+              "sandboxed": true,
+              "seed": "15391417945758074941",
+              "status": "valid",
+              "value": 1.5705203222115742
+            }
+          ],
           "stage": "promotion",
           "status": "promoted",
           "value": 1.5677011091813022
@@ -1091,9 +1676,33 @@
           "by": "Ryun1",
           "commit": "60ce08783bd4fe87231583c80e24629a25951eca",
           "diff": "diffs/ledger-cbor/60ce08783bd4fe87231583c80e24629a25951eca.patch",
+          "min_improvement_bips": null,
           "model": "",
+          "page": "ledger-cbor/s/60ce08783bd4fe87231583c80e24629a25951eca.html",
           "reason": "claims 1.578142030191905 vs record 1.4002637165382688; promotion decides",
           "record_before": 1.4002637165382688,
+          "runs": [
+            {
+              "host": "github-actions Linux 20261116.133.1; linux x86_64; Intel(R) Xeon(R) 6975P-C; 4 cpus",
+              "metrics": {
+                "guard": "pass",
+                "instructions": 89558775,
+                "n": 800,
+                "reference_instructions": 141336467,
+                "speedup": 1.578142030191905,
+                "wall_attempts": 1,
+                "wall_cross_block": 0.0219,
+                "wall_rel_mad_candidate": 0.0084,
+                "wall_rel_mad_reference": 0.0055,
+                "wall_speedup": 1.7804
+              },
+              "paired_ratio": null,
+              "sandboxed": true,
+              "seed": "12437658346792641744",
+              "status": "valid",
+              "value": 1.578142030191905
+            }
+          ],
           "stage": "pr",
           "status": "valid_claim_better",
           "value": 1.578142030191905
@@ -1103,9 +1712,53 @@
           "by": "Ryun1",
           "commit": "eb4318645592a69d7e4393078568b9e1a0f5f837",
           "diff": "diffs/ledger-cbor/eb4318645592a69d7e4393078568b9e1a0f5f837.patch",
+          "min_improvement_bips": null,
           "model": "",
+          "page": "ledger-cbor/s/eb4318645592a69d7e4393078568b9e1a0f5f837.html",
           "reason": "candidate/record = 1.0412552453292703 on the same samples (bar 0.01)",
           "record_before": 1.3507871794243989,
+          "runs": [
+            {
+              "host": "github-actions Linux 20261116.133.1; linux x86_64; Intel(R) Xeon(R) 6975P-C; 4 cpus",
+              "metrics": {
+                "guard": "pass",
+                "instructions": 89274460,
+                "n": 800,
+                "reference_instructions": 126903220,
+                "speedup": 1.421495240632091,
+                "wall_attempts": 1,
+                "wall_cross_block": 0.0458,
+                "wall_rel_mad_candidate": 0.0108,
+                "wall_rel_mad_reference": 0.0038,
+                "wall_speedup": 1.491
+              },
+              "paired_ratio": 1.0412415919359137,
+              "sandboxed": true,
+              "seed": "17502292011817236820",
+              "status": "valid",
+              "value": 1.421495240632091
+            },
+            {
+              "host": "github-actions Linux 20261116.376.1; linux x86_64; AMD EPYC 9V45 96-Core Processor; 4 cpus",
+              "metrics": {
+                "guard": "pass",
+                "instructions": 93033103,
+                "n": 800,
+                "reference_instructions": 128295644,
+                "speedup": 1.3790321924444464,
+                "wall_attempts": 1,
+                "wall_cross_block": 0.0523,
+                "wall_rel_mad_candidate": 0.0183,
+                "wall_rel_mad_reference": 0.0166,
+                "wall_speedup": 1.5895
+              },
+              "paired_ratio": 1.041268898722627,
+              "sandboxed": true,
+              "seed": "6689957073023802597",
+              "status": "valid",
+              "value": 1.3790321924444464
+            }
+          ],
           "stage": "promotion",
           "status": "promoted",
           "value": 1.4002637165382688
@@ -1115,9 +1768,33 @@
           "by": "Ryun1",
           "commit": "08a7da0d4a13b814df8e03dbd111c4ee447ec43b",
           "diff": "diffs/ledger-cbor/08a7da0d4a13b814df8e03dbd111c4ee447ec43b.patch",
+          "min_improvement_bips": null,
           "model": "",
+          "page": "ledger-cbor/s/08a7da0d4a13b814df8e03dbd111c4ee447ec43b.html",
           "reason": "claims 1.3925818193275807 vs record 1.3507871794243989; promotion decides",
           "record_before": 1.3507871794243989,
+          "runs": [
+            {
+              "host": "github-actions Linux 20261111.370.1; linux x86_64; AMD EPYC 7763 64-Core Processor; 4 cpus",
+              "metrics": {
+                "guard": "pass",
+                "instructions": 93181284,
+                "n": 800,
+                "reference_instructions": 129762562,
+                "speedup": 1.3925818193275807,
+                "wall_attempts": 1,
+                "wall_cross_block": 0.0208,
+                "wall_rel_mad_candidate": 0.0043,
+                "wall_rel_mad_reference": 0.013,
+                "wall_speedup": 1.3758
+              },
+              "paired_ratio": null,
+              "sandboxed": true,
+              "seed": "2033923771746935797",
+              "status": "valid",
+              "value": 1.3925818193275807
+            }
+          ],
           "stage": "pr",
           "status": "valid_claim_better",
           "value": 1.3925818193275807
@@ -1127,9 +1804,53 @@
           "by": "Ryun1",
           "commit": "80a6f2c69bdd84397003927100aab7135bbd8d1f",
           "diff": "diffs/ledger-cbor/80a6f2c69bdd84397003927100aab7135bbd8d1f.patch",
+          "min_improvement_bips": null,
           "model": "",
+          "page": "ledger-cbor/s/80a6f2c69bdd84397003927100aab7135bbd8d1f.html",
           "reason": "candidate/record = 1.2044310846546236 on the same samples (bar 0.01)",
           "record_before": 1.1326747640764825,
+          "runs": [
+            {
+              "host": "github-actions Linux 20261111.370.1; linux x86_64; AMD EPYC 7763 64-Core Processor; 2 cpus",
+              "metrics": {
+                "guard": "pass",
+                "instructions": 88177973,
+                "n": 800,
+                "reference_instructions": 118192854,
+                "speedup": 1.3403897819243362,
+                "wall_attempts": 1,
+                "wall_cross_block": 0.0059,
+                "wall_rel_mad_candidate": 0.0029,
+                "wall_rel_mad_reference": 0.004,
+                "wall_speedup": 1.2605
+              },
+              "paired_ratio": 1.198404591212866,
+              "sandboxed": true,
+              "seed": "15294127364869135030",
+              "status": "valid",
+              "value": 1.3403897819243362
+            },
+            {
+              "host": "github-actions Linux 20261111.370.1; linux x86_64; AMD EPYC 9V45 96-Core Processor; 2 cpus",
+              "metrics": {
+                "guard": "pass",
+                "instructions": 91951310,
+                "n": 800,
+                "reference_instructions": 125162705,
+                "speedup": 1.3611845769244617,
+                "wall_attempts": 1,
+                "wall_cross_block": 0.0055,
+                "wall_rel_mad_candidate": 0.0102,
+                "wall_rel_mad_reference": 0.0054,
+                "wall_speedup": 1.454
+              },
+              "paired_ratio": 1.210457578096381,
+              "sandboxed": true,
+              "seed": "15927841568639815908",
+              "status": "valid",
+              "value": 1.3611845769244617
+            }
+          ],
           "stage": "promotion",
           "status": "promoted",
           "value": 1.3507871794243989
@@ -1139,9 +1860,33 @@
           "by": "Ryun1",
           "commit": "7e51a48b5277e0863d2838dcbcb1454bd663819f",
           "diff": "diffs/ledger-cbor/7e51a48b5277e0863d2838dcbcb1454bd663819f.patch",
+          "min_improvement_bips": null,
           "model": "",
+          "page": "ledger-cbor/s/7e51a48b5277e0863d2838dcbcb1454bd663819f.html",
           "reason": "claims 1.389467995099713 vs record 1.1326747640764825; promotion decides",
           "record_before": 1.1326747640764825,
+          "runs": [
+            {
+              "host": "github-actions Linux 20261111.370.1; linux x86_64; AMD EPYC 7763 64-Core Processor; 2 cpus",
+              "metrics": {
+                "guard": "pass",
+                "instructions": 92805179,
+                "n": 800,
+                "reference_instructions": 128949826,
+                "speedup": 1.389467995099713,
+                "wall_attempts": 1,
+                "wall_cross_block": 0.014,
+                "wall_rel_mad_candidate": 0.0089,
+                "wall_rel_mad_reference": 0.009,
+                "wall_speedup": 1.3065
+              },
+              "paired_ratio": null,
+              "sandboxed": true,
+              "seed": "12330536578192043520",
+              "status": "valid",
+              "value": 1.389467995099713
+            }
+          ],
           "stage": "pr",
           "status": "valid_claim_better",
           "value": 1.389467995099713
@@ -1151,9 +1896,22 @@
           "by": "Ryun1",
           "commit": "7e51a48b5277e0863d2838dcbcb1454bd663819f",
           "diff": null,
+          "min_improvement_bips": null,
           "model": "",
+          "page": "ledger-cbor/s/7e51a48b5277e0863d2838dcbcb1454bd663819f.html",
           "reason": "a run failed for infrastructure reasons",
           "record_before": 1.1326747640764825,
+          "runs": [
+            {
+              "host": "github-actions Linux 20261111.127.1; linux x86_64; Intel(R) Xeon(R) 6975P-C; 2 cpus",
+              "metrics": {},
+              "paired_ratio": null,
+              "sandboxed": true,
+              "seed": null,
+              "status": "infra_failed",
+              "value": null
+            }
+          ],
           "stage": "pr",
           "status": "infra_failed",
           "value": null
@@ -1163,9 +1921,22 @@
           "by": "Ryun1",
           "commit": "7e51a48b5277e0863d2838dcbcb1454bd663819f",
           "diff": null,
+          "min_improvement_bips": null,
           "model": "",
+          "page": "ledger-cbor/s/7e51a48b5277e0863d2838dcbcb1454bd663819f.html",
           "reason": "a run failed for infrastructure reasons",
           "record_before": 1.1326747640764825,
+          "runs": [
+            {
+              "host": "github-actions Linux 20261111.370.1; linux x86_64; AMD EPYC 7763 64-Core Processor; 2 cpus",
+              "metrics": {},
+              "paired_ratio": null,
+              "sandboxed": true,
+              "seed": null,
+              "status": "infra_failed",
+              "value": null
+            }
+          ],
           "stage": "pr",
           "status": "infra_failed",
           "value": null
@@ -1175,9 +1946,22 @@
           "by": "Ryun1",
           "commit": "7e51a48b5277e0863d2838dcbcb1454bd663819f",
           "diff": null,
+          "min_improvement_bips": null,
           "model": "",
+          "page": "ledger-cbor/s/7e51a48b5277e0863d2838dcbcb1454bd663819f.html",
           "reason": "a run failed for infrastructure reasons",
           "record_before": 1.1326747640764825,
+          "runs": [
+            {
+              "host": "github-actions Linux 20261111.127.1; linux x86_64; Intel(R) Xeon(R) 6975P-C; 2 cpus",
+              "metrics": {},
+              "paired_ratio": null,
+              "sandboxed": true,
+              "seed": null,
+              "status": "infra_failed",
+              "value": null
+            }
+          ],
           "stage": "pr",
           "status": "infra_failed",
           "value": null
@@ -1187,9 +1971,42 @@
           "by": "Ryun1",
           "commit": "92e5bfd507f8895bfcf2c74360f99e16405adba6",
           "diff": null,
+          "min_improvement_bips": null,
           "model": "",
+          "page": "ledger-cbor/s/92e5bfd507f8895bfcf2c74360f99e16405adba6.html",
           "reason": "verify failed",
           "record_before": 1.1326747640764825,
+          "runs": [
+            {
+              "host": "github-actions Linux 20261111.370.1; linux x86_64; AMD EPYC 7763 64-Core Processor; 2 cpus",
+              "metrics": {
+                "guard": "pass",
+                "instructions": 64937615,
+                "n": 800,
+                "reference_instructions": 86232607,
+                "speedup": 1.327929998661023,
+                "wall_attempts": 1,
+                "wall_cross_block": 0.04,
+                "wall_rel_mad_candidate": 0.0257,
+                "wall_rel_mad_reference": 0.0152,
+                "wall_speedup": 1.2374
+              },
+              "paired_ratio": 1.2127527785842067,
+              "sandboxed": true,
+              "seed": "8631914975142318917",
+              "status": "valid",
+              "value": 1.327929998661023
+            },
+            {
+              "host": "github-actions Linux 20261111.370.1; linux x86_64; AMD EPYC 9V45 96-Core Processor; 2 cpus",
+              "metrics": {},
+              "paired_ratio": null,
+              "sandboxed": true,
+              "seed": "8972717340937032112",
+              "status": "rejected",
+              "value": null
+            }
+          ],
           "stage": "promotion",
           "status": "rejected",
           "value": null
@@ -1199,9 +2016,33 @@
           "by": "Ryun1",
           "commit": "93ef03b59087ef088f47eb7812da8210acc681e0",
           "diff": "diffs/ledger-cbor/93ef03b59087ef088f47eb7812da8210acc681e0.patch",
+          "min_improvement_bips": null,
           "model": "",
+          "page": "ledger-cbor/s/93ef03b59087ef088f47eb7812da8210acc681e0.html",
           "reason": "claims 1.399597533089562 vs record 1.1326747640764825; promotion decides",
           "record_before": 1.1326747640764825,
+          "runs": [
+            {
+              "host": "github-actions Linux 20261111.370.1; linux x86_64; INTEL(R) XEON(R) PLATINUM 8573C; 2 cpus",
+              "metrics": {
+                "guard": "pass",
+                "instructions": 70337211,
+                "n": 800,
+                "reference_instructions": 98443787,
+                "speedup": 1.399597533089562,
+                "wall_attempts": 1,
+                "wall_cross_block": 0.0136,
+                "wall_rel_mad_candidate": 0.0101,
+                "wall_rel_mad_reference": 0.0066,
+                "wall_speedup": 1.3253
+              },
+              "paired_ratio": null,
+              "sandboxed": true,
+              "seed": "3691614605459128971",
+              "status": "valid",
+              "value": 1.399597533089562
+            }
+          ],
           "stage": "pr",
           "status": "valid_claim_better",
           "value": 1.399597533089562
@@ -1211,9 +2052,53 @@
           "by": "Ryun1",
           "commit": "84ef7a006e0db0b1363610e52d505acc81081050",
           "diff": "diffs/ledger-cbor/84ef7a006e0db0b1363610e52d505acc81081050.patch",
+          "min_improvement_bips": null,
           "model": "",
+          "page": "ledger-cbor/s/84ef7a006e0db0b1363610e52d505acc81081050.html",
           "reason": "candidate/record = 1.1205733975726817 on the same samples (bar 0.01)",
           "record_before": 1.013430150878856,
+          "runs": [
+            {
+              "host": "github-actions Linux 20261101.360.1; linux x86_64; AMD EPYC 9V74 80-Core Processor; 2 cpus",
+              "metrics": {
+                "guard": "pass",
+                "instructions": 84406386,
+                "n": 800,
+                "reference_instructions": 96006965,
+                "speedup": 1.1374372195013775,
+                "wall_attempts": 1,
+                "wall_cross_block": 0.0384,
+                "wall_rel_mad_candidate": 0.0134,
+                "wall_rel_mad_reference": 0.0188,
+                "wall_speedup": 1.1123
+              },
+              "paired_ratio": 1.1252089704891526,
+              "sandboxed": true,
+              "seed": "6909013646949415066",
+              "status": "valid",
+              "value": 1.1374372195013775
+            },
+            {
+              "host": "github-actions Linux 20261111.370.1; linux x86_64; AMD EPYC 7763 64-Core Processor; 2 cpus",
+              "metrics": {
+                "guard": "pass",
+                "instructions": 77569431,
+                "n": 800,
+                "reference_instructions": 87491516,
+                "speedup": 1.1279123086515872,
+                "wall_attempts": 1,
+                "wall_cross_block": 0.0226,
+                "wall_rel_mad_candidate": 0.0032,
+                "wall_rel_mad_reference": 0.0124,
+                "wall_speedup": 1.1244
+              },
+              "paired_ratio": 1.1159378246562108,
+              "sandboxed": true,
+              "seed": "7107778003361060559",
+              "status": "valid",
+              "value": 1.1279123086515872
+            }
+          ],
           "stage": "promotion",
           "status": "promoted",
           "value": 1.1326747640764825
@@ -1223,9 +2108,33 @@
           "by": "Ryun1",
           "commit": "91ce366113f672ecba60d3d08fca848f783e8a3f",
           "diff": "diffs/ledger-cbor/91ce366113f672ecba60d3d08fca848f783e8a3f.patch",
+          "min_improvement_bips": null,
           "model": "",
+          "page": "ledger-cbor/s/91ce366113f672ecba60d3d08fca848f783e8a3f.html",
           "reason": "claims 1.1053536702693507 vs record 1.013430150878856; promotion decides",
           "record_before": 1.013430150878856,
+          "runs": [
+            {
+              "host": "github-actions Linux 20261111.370.1; linux x86_64; AMD EPYC 7763 64-Core Processor; 2 cpus",
+              "metrics": {
+                "guard": "pass",
+                "instructions": 81706769,
+                "n": 800,
+                "reference_instructions": 90314877,
+                "speedup": 1.1053536702693507,
+                "wall_attempts": 1,
+                "wall_cross_block": 0.0112,
+                "wall_rel_mad_candidate": 0.0129,
+                "wall_rel_mad_reference": 0.011,
+                "wall_speedup": 1.0842
+              },
+              "paired_ratio": null,
+              "sandboxed": true,
+              "seed": "2503130506013973912",
+              "status": "valid",
+              "value": 1.1053536702693507
+            }
+          ],
           "stage": "pr",
           "status": "valid_claim_better",
           "value": 1.1053536702693507
@@ -1235,9 +2144,53 @@
           "by": "Ryun1",
           "commit": "b7504c547b96265f051cc9021ac887307c8c865a",
           "diff": null,
+          "min_improvement_bips": null,
           "model": "",
+          "page": "ledger-cbor/s/b7504c547b96265f051cc9021ac887307c8c865a.html",
           "reason": "independent runs disagree beyond 0.005",
           "record_before": 1.013430150878856,
+          "runs": [
+            {
+              "host": "github-actions Linux 20261111.370.1; linux x86_64; AMD EPYC 7763 64-Core Processor; 2 cpus",
+              "metrics": {
+                "guard": "pass",
+                "instructions": 74514529,
+                "n": 800,
+                "reference_instructions": 83376301,
+                "speedup": 1.1189267666175546,
+                "wall_attempts": 1,
+                "wall_cross_block": 0.0359,
+                "wall_rel_mad_candidate": 0.0084,
+                "wall_rel_mad_reference": 0.0077,
+                "wall_speedup": 1.1112
+              },
+              "paired_ratio": 1.1024629693977206,
+              "sandboxed": true,
+              "seed": "1266860824934669098",
+              "status": "valid",
+              "value": 1.1189267666175546
+            },
+            {
+              "host": "github-actions Linux 20261111.370.1; linux x86_64; AMD EPYC 7763 64-Core Processor; 2 cpus",
+              "metrics": {
+                "guard": "pass",
+                "instructions": 77016314,
+                "n": 800,
+                "reference_instructions": 85302751,
+                "speedup": 1.1075932691351602,
+                "wall_attempts": 1,
+                "wall_cross_block": 0.0127,
+                "wall_rel_mad_candidate": 0.012,
+                "wall_rel_mad_reference": 0.011,
+                "wall_speedup": 1.093
+              },
+              "paired_ratio": 1.0942364526346648,
+              "sandboxed": true,
+              "seed": "7612711297197167882",
+              "status": "valid",
+              "value": 1.1075932691351602
+            }
+          ],
           "stage": "promotion",
           "status": "infra_failed",
           "value": 1.1132600178763574
@@ -1247,9 +2200,33 @@
           "by": "Ryun1",
           "commit": "df4933b39b945fd220484eec2a9a4345ed93e4b4",
           "diff": "diffs/ledger-cbor/df4933b39b945fd220484eec2a9a4345ed93e4b4.patch",
+          "min_improvement_bips": null,
           "model": "",
+          "page": "ledger-cbor/s/df4933b39b945fd220484eec2a9a4345ed93e4b4.html",
           "reason": "claims 1.0963363298988489 vs record 1.013430150878856; promotion decides",
           "record_before": 1.013430150878856,
+          "runs": [
+            {
+              "host": "github-actions Linux 20261111.370.1; linux x86_64; AMD EPYC 9V74 80-Core Processor; 2 cpus",
+              "metrics": {
+                "guard": "pass",
+                "instructions": 79862540,
+                "n": 800,
+                "reference_instructions": 87556204,
+                "speedup": 1.0963363298988489,
+                "wall_attempts": 1,
+                "wall_cross_block": 0.0255,
+                "wall_rel_mad_candidate": 0.0189,
+                "wall_rel_mad_reference": 0.0062,
+                "wall_speedup": 1.072
+              },
+              "paired_ratio": null,
+              "sandboxed": true,
+              "seed": "18224438342360845982",
+              "status": "valid",
+              "value": 1.0963363298988489
+            }
+          ],
           "stage": "pr",
           "status": "valid_claim_better",
           "value": 1.0963363298988489
@@ -1259,9 +2236,53 @@
           "by": "Ryun1",
           "commit": "3bf6967fb8862eb9bd6d8e8c0464cd564133ccbf",
           "diff": "diffs/ledger-cbor/3bf6967fb8862eb9bd6d8e8c0464cd564133ccbf.patch",
+          "min_improvement_bips": null,
           "model": "",
+          "page": "ledger-cbor/s/3bf6967fb8862eb9bd6d8e8c0464cd564133ccbf.html",
           "reason": "candidate/record = 1.0134094110163863 on the same samples (bar 0.01)",
           "record_before": 1.000012450031894,
+          "runs": [
+            {
+              "host": "github-actions Linux 20261101.360.1; linux x86_64; AMD EPYC 9V74 80-Core Processor; 2 cpus",
+              "metrics": {
+                "guard": "pass",
+                "instructions": 83215323,
+                "n": 800,
+                "reference_instructions": 84202825,
+                "speedup": 1.011866828901211,
+                "wall_attempts": 1,
+                "wall_cross_block": 0.023,
+                "wall_rel_mad_candidate": 0.0097,
+                "wall_rel_mad_reference": 0.014,
+                "wall_speedup": 1.0038
+              },
+              "paired_ratio": 1.0118399588374412,
+              "sandboxed": true,
+              "seed": "12517963920520036982",
+              "status": "valid",
+              "value": 1.011866828901211
+            },
+            {
+              "host": "github-actions Linux 20261111.370.1; linux x86_64; AMD EPYC 7763 64-Core Processor; 2 cpus",
+              "metrics": {
+                "guard": "pass",
+                "instructions": 91311000,
+                "n": 800,
+                "reference_instructions": 92680069,
+                "speedup": 1.014993472856501,
+                "wall_attempts": 1,
+                "wall_cross_block": 0.0296,
+                "wall_rel_mad_candidate": 0.0037,
+                "wall_rel_mad_reference": 0.0104,
+                "wall_speedup": 1.0214
+              },
+              "paired_ratio": 1.0149788631953314,
+              "sandboxed": true,
+              "seed": "2442351623670501395",
+              "status": "valid",
+              "value": 1.014993472856501
+            }
+          ],
           "stage": "promotion",
           "status": "promoted",
           "value": 1.013430150878856
@@ -1271,9 +2292,33 @@
           "by": "Ryun1",
           "commit": "dd457e911766e2951f723c245f4ce429f46ab823",
           "diff": "diffs/ledger-cbor/dd457e911766e2951f723c245f4ce429f46ab823.patch",
+          "min_improvement_bips": null,
           "model": "",
+          "page": "ledger-cbor/s/dd457e911766e2951f723c245f4ce429f46ab823.html",
           "reason": "claims 1.0106992674008914 vs record 1.000012450031894; promotion decides",
           "record_before": 1.000012450031894,
+          "runs": [
+            {
+              "host": "github-actions Linux 20261101.360.1; linux x86_64; AMD EPYC 9V45 96-Core Processor; 2 cpus",
+              "metrics": {
+                "guard": "pass",
+                "instructions": 84128003,
+                "n": 800,
+                "reference_instructions": 85028111,
+                "speedup": 1.0106992674008914,
+                "wall_attempts": 1,
+                "wall_cross_block": 0.0362,
+                "wall_rel_mad_candidate": 0.0136,
+                "wall_rel_mad_reference": 0.0213,
+                "wall_speedup": 1.0193
+              },
+              "paired_ratio": null,
+              "sandboxed": true,
+              "seed": "11495071896541076890",
+              "status": "valid",
+              "value": 1.0106992674008914
+            }
+          ],
           "stage": "pr",
           "status": "valid_claim_better",
           "value": 1.0106992674008914
@@ -1283,9 +2328,51 @@
           "by": "Ryun1",
           "commit": "68e6d8eadcc9e1bdb824cf0d6f066ce6f94a26ba",
           "diff": null,
+          "min_improvement_bips": null,
           "model": "",
+          "page": "ledger-cbor/s/68e6d8eadcc9e1bdb824cf0d6f066ce6f94a26ba.html",
           "reason": "a run failed for infrastructure reasons",
           "record_before": 1.000012450031894,
+          "runs": [
+            {
+              "host": "github-actions Linux 20261101.360.1; linux x86_64; AMD EPYC 9V74 80-Core Processor; 2 cpus",
+              "metrics": {
+                "guard": "pass",
+                "instructions": 85805770,
+                "n": 800,
+                "reference_instructions": 87092717,
+                "speedup": 1.0149983736524946,
+                "wall_cross_block": 0.0196,
+                "wall_rel_mad_candidate": 0.0104,
+                "wall_rel_mad_reference": 0.0118,
+                "wall_speedup": 1.0116
+              },
+              "paired_ratio": 1.0149919640351954,
+              "sandboxed": true,
+              "seed": "5207843129435006521",
+              "status": "valid",
+              "value": 1.0149983736524946
+            },
+            {
+              "host": "github-actions Linux 20261101.360.1; linux x86_64; Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz; 2 cpus",
+              "metrics": {
+                "guard": "unstable",
+                "instructions": 83465170,
+                "n": 800,
+                "reference_instructions": 84946307,
+                "speedup": 1.0177455697987556,
+                "wall_cross_block": 0.2219,
+                "wall_rel_mad_candidate": 0.0068,
+                "wall_rel_mad_reference": 0.0141,
+                "wall_speedup": 1.0014
+              },
+              "paired_ratio": 1.017716503920592,
+              "sandboxed": true,
+              "seed": "17266608750234936781",
+              "status": "infra_failed",
+              "value": 1.0177455697987556
+            }
+          ],
           "stage": "promotion",
           "status": "infra_failed",
           "value": 1.0163719717256252
@@ -1295,9 +2382,32 @@
           "by": "Ryun1",
           "commit": "e8d100ec33458bc1c039862f2cf79c9841e5e230",
           "diff": "diffs/ledger-cbor/e8d100ec33458bc1c039862f2cf79c9841e5e230.patch",
+          "min_improvement_bips": null,
           "model": "",
+          "page": "ledger-cbor/s/e8d100ec33458bc1c039862f2cf79c9841e5e230.html",
           "reason": "claims 1.0134128137894802 vs record 1.000012450031894; promotion decides",
           "record_before": 1.000012450031894,
+          "runs": [
+            {
+              "host": "github-actions Linux 20261101.360.1; linux x86_64; AMD EPYC 9V45 96-Core Processor; 2 cpus",
+              "metrics": {
+                "guard": "pass",
+                "instructions": 84220956,
+                "n": 800,
+                "reference_instructions": 85350596,
+                "speedup": 1.0134128137894802,
+                "wall_cross_block": 0.063,
+                "wall_rel_mad_candidate": 0.0196,
+                "wall_rel_mad_reference": 0.0205,
+                "wall_speedup": 1.0403
+              },
+              "paired_ratio": null,
+              "sandboxed": true,
+              "seed": "16530870028585144502",
+              "status": "valid",
+              "value": 1.0134128137894802
+            }
+          ],
           "stage": "pr",
           "status": "valid_claim_better",
           "value": 1.0134128137894802
@@ -1307,9 +2417,51 @@
           "by": "Ryun1",
           "commit": "996a92bf310a279a33d4ea821956a75a4149a9c6",
           "diff": null,
+          "min_improvement_bips": null,
           "model": "",
+          "page": null,
           "reason": "",
           "record_before": null,
+          "runs": [
+            {
+              "host": "github-actions Linux 20261101.360.1; linux x86_64; AMD EPYC 9V74 80-Core Processor; 2 cpus",
+              "metrics": {
+                "guard": "pass",
+                "instructions": 84136357,
+                "n": 800,
+                "reference_instructions": 84137930,
+                "speedup": 1.0000186958415611,
+                "wall_cross_block": 0.0092,
+                "wall_rel_mad_candidate": 0.0134,
+                "wall_rel_mad_reference": 0.0064,
+                "wall_speedup": 0.9929
+              },
+              "paired_ratio": null,
+              "sandboxed": true,
+              "seed": "10258718965969687411",
+              "status": "valid",
+              "value": 1.0000186958415611
+            },
+            {
+              "host": "github-actions Linux 20261101.360.1; linux x86_64; AMD EPYC 9V45 96-Core Processor; 2 cpus",
+              "metrics": {
+                "guard": "pass",
+                "instructions": 90422293,
+                "n": 800,
+                "reference_instructions": 90422854,
+                "speedup": 1.0000062042222264,
+                "wall_cross_block": 0.0303,
+                "wall_rel_mad_candidate": 0.0152,
+                "wall_rel_mad_reference": 0.0133,
+                "wall_speedup": 1.0201
+              },
+              "paired_ratio": null,
+              "sandboxed": true,
+              "seed": "12771310971761637168",
+              "status": "valid",
+              "value": 1.0000062042222264
+            }
+          ],
           "stage": "baseline",
           "status": "baseline",
           "value": 1.000012450031894
@@ -1415,6 +2567,7 @@
             "this_challenge": false
           }
         ],
+        "metrics": [],
         "one_line": "Make cardano-ledger decode Cardano transactions in fewer CPU instructions, without changing what it accepts.",
         "sources": [
           "cardano-ledger @ 7827506, libs/cardano-ledger-core/src/Cardano/Ledger/MempoolTx/Internal.hs: MempoolTx is 'a top-level transaction as it is received by the mempool'; mempool and block transactions do not share a serialization",
@@ -1447,13 +2600,21 @@
       ],
       "family": "perf",
       "feed": "feeds/ledger-cbor.json",
+      "judging": {
+        "pairing": "two independent runs on main must both clear the bar, or both miss it",
+        "runner": "ubuntu-24.04",
+        "salted_inputs": true,
+        "statistic": "the challenge's score command"
+      },
       "max_bytes": 4194304,
       "metric": "speedup",
       "min_improvement_bips": 100,
+      "page": "ledger-cbor/index.html",
       "prompt": "You are helping me contribute to the ledger-cbor challenge: make cardano-ledger decode real mainnet Conway transactions in fewer CPU instructions, without changing what it decodes or what it rejects. This is the decoder cardano-node runs on every transaction, so a decoder that accepts or rejects anything differently is a consensus bug, not a speedup. Correctness comes first: a faster decoder that differs from the reference anywhere is rejected.\n\nSetup\n- The challenge lives in the private repo github.com/Ryun1/auto-research-challenge-builder, under challenges/ledger-cbor/. I am a collaborator on it. If it is not cloned yet: git clone git@github.com:Ryun1/auto-research-challenge-builder.git\n- Before changing anything, read challenges/ledger-cbor/README.md (goal, scoring, policy) and challenges/ledger-cbor/SUBMITTING.md (the full walkthrough). They are the source of truth. If this prompt and those files disagree, follow the files and tell me.\n- Start from the latest main: git fetch origin && git switch -c <my-github-name>/ledger-cbor-<idea> origin/main\n- Push branches to this repo. Do not fork: a pull request from a fork gets no score comment.\n\nHow it is scored\n- The score is speedup = reference instructions / candidate instructions, counted by Callgrind on a fresh sample of recent mainnet transactions that CI draws after the code is built. A paired wall-time check rejects a change that makes decoding measurably slower.\n- A change counts only if it beats the current record by at least 1%. The record and every earlier attempt are in challenges/ledger-cbor/results.jsonl: read it to see where the bar is and what has been tried.\n- Correct means identical to the reference on every input: the same decoded value, the same re-encoded bytes, the same accept or reject decision on mutated inputs, and nothing left unevaluated that the reference evaluates.\n\nWhat you may change\n- Only existing .hs files under challenges/ledger-cbor/candidate/<package>/src/. No new, deleted or renamed files, and nothing outside candidate/.\n- No new unsafe* functions, FFI, Template Haskell, CPP lines, IO or imports of GHC internals. The Policy section of the README has the exact allowlist. Everything under candidate/ must stay below 4 MiB in total.\n\nWhere to look\n- A profile of the reference shows the editable packages running about a quarter of the instructions directly (mary 9%, binary 6%, babbage, conway and alonzo 5%, core 3%) and the GHC runtime another 38%, much of it closure application and allocation that the shape of the decoders decides. A Rust decoder (pallas) needs about 4.5x fewer instructions on the same transactions, so there is room.\n- One change that scored about 1% as a pull request replaced a decode that went through the Coders interpreter (the MaryValue pair) with a direct decoder. Similar places are worth checking, but treat that as a lead, not a finding: measure.\n- Keep error behaviour and laziness exactly as they are.\n\nHow to work\n1. Pick one idea, small enough to reason about. One idea per pull request.\n2. Make the change, then run the gate. It works on macOS and Linux and needs only git and Rust:\n   cargo build --release && ./target/release/cb gate --base origin/main --head HEAD\n   It must print \"gate ok: ledger-cbor\".\n3. If this machine is Linux with GHC 9.6.7, cabal 3.16 and valgrind, build and measure locally from challenges/ledger-cbor/: ./setup.sh (35+ minutes the first time), then ./build.sh, CB_SEED=1 ./verifier/run and CB_SEED=1 ./bench/run. The build does not work on macOS: skip this step there and let CI build it.\n4. Commit, push the branch and open a pull request against main. In the description say what changed, why the decoder still accepts, rejects and evaluates exactly what it did before, and any numbers you measured.\n5. CI comments the result on the pull request, usually within tens of minutes. Read it and tell me the status and the speedup. \"valid claim better\" means it beats the record by 1% and is ready for the maintainer. \"rejected\" with \"verify failed\" means the output differs from the reference somewhere.\n\nLimits\n- Do not push to main and do not merge the pull request. The maintainer merges, and two fresh runs on main then decide whether it becomes the record.\n- Do not edit the judge, the tests, the workflows or results.jsonl.\n- Report honestly. Local numbers come from a public sample and are only a guide; the score is CI's. If an idea does not pay off, say so and show the numbers instead of tuning until it looks good.\n- Every push to a pull request costs the organisers build time, and the pipeline refuses an account's pushes after 10 in 24 hours. Measure before you push, and ask me before starting a second idea.",
       "record": {
         "at": "2026-12-04T23:10:34Z",
         "by": "ptrdsh",
+        "status": "promoted",
         "value": 1.6068960924312412
       },
       "slug": "ledger-cbor",
@@ -1462,10 +2623,10 @@
       "submission_mode": "inplace",
       "submit_steps": [
         "Branch, don't fork. You are a collaborator, so push a branch to this repo and open the PR from it against main.",
-        "What you may change",
+        "What you may change. Only existing .hs files under challenges/ledger-cbor/candidate/<package>/src/. The file set is frozen: the cabal files are upstream's, so a new module wouldn't build, and new or deleted files are refused. One challenge per PR, nothing outside candidate/, no symlinks or submodules, and at most 4 MiB in total under candidate/ (the baseline is about 2.6 MB). The Haskell allowlist…",
         "Build and test locally (Linux only). The build needs GHC 9.6.7, cabal 3.16, python3, rsync and the Cardano system libraries (libsodium, secp256k1, blst). Scoring also needs valgrind. setup.sh uses GNU sed -i, so it fails on macOS. On a Mac, edit there and build on a Linux machine, or let CI build it.",
         "Open the PR and read the result. Opening the PR, and every later push to it, starts the Submission workflow. A new push cancels the run in progress for that PR.",
-        "After the merge. The maintainer merges PRs one at a time. The merge starts the Promote workflow on main, which takes about 20 minutes with warm caches (longer after a cold rebuild). It makes two independent runs, each on its own fresh pool and seed. Each run scores your tree and the current record's tree on the same sample, and it also builds and runs the upstream test suites of five packages (bin…"
+        "After the merge. The maintainer merges PRs one at a time. The merge starts the Promote workflow on main, which takes about 20 minutes with warm caches (longer after a cold rebuild). It makes two independent runs, each on its own fresh pool and seed. Each run scores your tree and the current record's tree on the same sample, and it also builds and runs the upstream test suites of five packages…"
       ],
       "summary": "Make cardano-ledger decode real mainnet Conway transactions in fewer instructions, without changing what it decodes or what it rejects. The editable code is the src/ of the decoding stack: cardano-ledger-binary (the Decoder monad, Annotator, coders, primitives), cardano-ledger-core and the era packages from Shelley to Conway (the per-field instances, MaryValue, BabbageTxOut, the Conway tx body...).",
       "targets": [
@@ -1481,10 +2642,306 @@
           "year": null
         }
       ],
+      "threat_model": [
+        {
+          "items": [
+            "Finite or reusable inputs (is the input set fresh per run? how many?): each run verifies every tx in the pool, 600 mutants drawn with CB_SEED, the committed hard cases (corpus/tricky.hex.gz, up to 200 curated mainnet txs with rare shapes) with one seeded mutant each, plus 4 fixed edge cases. The hard cases are public, but they are only verified, never timed, so a table of them can't raise a score. CI scoring (submission and promote workflows) sets CB_POOL=fresh, so setup.sh fetches a new pool from random mainnet blocks in the last ~7 days (verifier/pool.py, 250 blocks drawn with os.urandom, at…",
+            "Caching or precomputation (can a table or memo pay off without knowing the seed?): scoring decodes each sampled tx once, and start-up is subtracted, so a cross-call memo has nothing to reuse. The repeat loop only runs for the wall-time guard. A global memo needs unsafePerformIO, an IORef or similar, which are banned.",
+            "Reading the reference, oracle, seed or expected output: the decoder is a pure library. cb gate runs an allowlist over src/ against the baseline (crates/cb/src/haskellpolicy.rs, #51), after lexing the way GHC does, so pragma case and spacing don't matter. Pragmas other than INLINE/UNPACK-style ones must appear verbatim in the same baseline file (no new OPTIONS_GHC, -pgmF, ANN, RULES or INCLUDE). LANGUAGE extensions must be on a safe list or already in that file. MagicHash, unboxed tuples/sums and unlifted types are allowed only where that baseline file has them (upstream: UnboxedTuples in core'…",
+            "Timing tricks (detecting the benchmark, doing less work when measured): there's no IO, so it can't see argv or env. The digest pass forces the full decoded value (show) and the re-encoded bytes, on the verify sample and on the exact txs that get timed. The timed pass forces it with rnf, and the candidate owns the NFData instance for Sized, so a digest can't show what rnf forced: verify repeats the timed decode + rnf and walks the heap with judge code (harness/HeapWalk.hs, no instance trusted). More unevaluated closures or more function closures than the reference leaves on the same tx is a rej…",
+            "Writing the score file directly, or editing anything outside the editable paths: the gate refuses files outside candidate/, symlinks and submodules. The candidate is only each package's src/ (same file set as the baseline); the cabal files, ghc-options, testlibs and tests come from the pinned clone, so they are frozen. Compile-time code that slips past the policy anyway runs in the build sandbox ([build_sandbox], cb score --sandbox). It has no network and its own pid namespace and /proc, so nothing outlives the build. Supplementary groups are dropped (docker) and no_new_privs blocks sudo. /run…"
+          ],
+          "title": "How could a wrong answer pass the verifier?"
+        },
+        {
+          "items": [
+            "Who reviews: a SNF maintainer, plus a cardano-ledger contributor if one agrees. Reject parity is consensus-critical, so any change to what is accepted gets a human read even when it passes the verifier."
+          ],
+          "title": "What does a large outlier (+100%) trigger?"
+        }
+      ],
       "title": "Cardano ledger: faster Conway CBOR decoding (cardano-ledger, Haskell)",
-      "to_beat": 1.6229650533555537
+      "to_beat": 1.6229650533555537,
+      "to_beat_strict": false
+    },
+    {
+      "agent": "pedersen/agent.md",
+      "attempts": [
+        {
+          "at": "2026-09-30T19:31:44Z",
+          "by": "Ryun1",
+          "commit": "8d1e29ac003b17d8a5e60a6235d904a2a4b3e5fc",
+          "diff": null,
+          "min_improvement_bips": null,
+          "model": "",
+          "page": "pedersen/s/8d1e29ac003b17d8a5e60a6235d904a2a4b3e5fc.html",
+          "reason": "verify failed",
+          "record_before": 1.0237309460732131,
+          "runs": [
+            {
+              "host": "github-actions Linux 20260927.320.1; linux x86_64; AMD EPYC 9V74 80-Core Processor; 2 cpus",
+              "metrics": {},
+              "paired_ratio": null,
+              "sandboxed": true,
+              "seed": "7922713007471094240",
+              "status": "rejected",
+              "value": null
+            }
+          ],
+          "stage": "pr",
+          "status": "rejected",
+          "value": null
+        },
+        {
+          "at": "2026-09-30T19:09:05Z",
+          "by": "Ryun1",
+          "commit": "61f0009e252edf3432a78377894ecfed5bfc0062",
+          "diff": "diffs/pedersen/61f0009e252edf3432a78377894ecfed5bfc0062.patch",
+          "min_improvement_bips": null,
+          "model": "",
+          "page": "pedersen/s/61f0009e252edf3432a78377894ecfed5bfc0062.html",
+          "reason": "1.0237239504094613 beats 1 by >= 0.01",
+          "record_before": 1.0,
+          "runs": [
+            {
+              "host": "github-actions Linux 20260927.320.1; linux x86_64; AMD EPYC 7763 64-Core Processor; 2 cpus",
+              "metrics": {
+                "guard": "pass",
+                "instructions": 296746363,
+                "n": 1000,
+                "reference_instructions": 303786359,
+                "speedup": 1.0237239504094613,
+                "wall_cross_block": 0.0021,
+                "wall_rel_mad_candidate": 0.0027,
+                "wall_rel_mad_reference": 0.0029,
+                "wall_speedup": 1.0024
+              },
+              "paired_ratio": null,
+              "sandboxed": true,
+              "seed": "10814110176846679351",
+              "status": "valid",
+              "value": 1.0237239504094613
+            },
+            {
+              "host": "github-actions Linux 20260920.314.1; linux x86_64; AMD EPYC 9V74 80-Core Processor; 2 cpus",
+              "metrics": {
+                "guard": "pass",
+                "instructions": 296568004,
+                "n": 1000,
+                "reference_instructions": 303607918,
+                "speedup": 1.023737941736965,
+                "wall_cross_block": 0.0259,
+                "wall_rel_mad_candidate": 0.0053,
+                "wall_rel_mad_reference": 0.0025,
+                "wall_speedup": 1.0116
+              },
+              "paired_ratio": null,
+              "sandboxed": true,
+              "seed": "8651853581605602376",
+              "status": "valid",
+              "value": 1.023737941736965
+            }
+          ],
+          "stage": "promotion",
+          "status": "promoted",
+          "value": 1.0237309460732131
+        },
+        {
+          "at": "2026-09-30T19:00:51Z",
+          "by": "Ryun1",
+          "commit": "5b344eacf1e0d9a21b219afba9e51156869eea4c",
+          "diff": "diffs/pedersen/5b344eacf1e0d9a21b219afba9e51156869eea4c.patch",
+          "min_improvement_bips": null,
+          "model": "",
+          "page": "pedersen/s/5b344eacf1e0d9a21b219afba9e51156869eea4c.html",
+          "reason": "claims 1.0237444378144849 vs record 1; promotion decides",
+          "record_before": 1.0,
+          "runs": [
+            {
+              "host": "github-actions Linux 20260927.320.1; linux x86_64; AMD EPYC 7763 64-Core Processor; 2 cpus",
+              "metrics": {
+                "guard": "pass",
+                "instructions": 296474065,
+                "n": 1000,
+                "reference_instructions": 303513675,
+                "speedup": 1.0237444378144849,
+                "wall_cross_block": 0.0194,
+                "wall_rel_mad_candidate": 0.0014,
+                "wall_rel_mad_reference": 0.0037,
+                "wall_speedup": 1.0156
+              },
+              "paired_ratio": null,
+              "sandboxed": true,
+              "seed": "4154030185456970806",
+              "status": "valid",
+              "value": 1.0237444378144849
+            }
+          ],
+          "stage": "pr",
+          "status": "valid_claim_better",
+          "value": 1.0237444378144849
+        },
+        {
+          "at": "2026-09-30T18:54:03Z",
+          "by": "Ryun1",
+          "commit": "9118d8f62ba73de7f06a5f435c8dcdb237e2de60",
+          "diff": null,
+          "min_improvement_bips": null,
+          "model": "",
+          "page": null,
+          "reason": "",
+          "record_before": null,
+          "runs": [
+            {
+              "host": "github-actions Linux 20260920.314.1; linux x86_64; AMD EPYC 7763 64-Core Processor; 2 cpus",
+              "metrics": {
+                "guard": "pass",
+                "instructions": 303734710,
+                "n": 1000,
+                "reference_instructions": 303734710,
+                "speedup": 1,
+                "wall_cross_block": 0.0159,
+                "wall_rel_mad_candidate": 0.0025,
+                "wall_rel_mad_reference": 0.0011,
+                "wall_speedup": 0.9922
+              },
+              "paired_ratio": null,
+              "sandboxed": true,
+              "seed": "8865465013231525288",
+              "status": "valid",
+              "value": 1.0
+            },
+            {
+              "host": "github-actions Linux 20260927.320.1; linux x86_64; AMD EPYC 7763 64-Core Processor; 2 cpus",
+              "metrics": {
+                "guard": "pass",
+                "instructions": 303506093,
+                "n": 1000,
+                "reference_instructions": 303506093,
+                "speedup": 1,
+                "wall_cross_block": 0.0159,
+                "wall_rel_mad_candidate": 0.0023,
+                "wall_rel_mad_reference": 0.0013,
+                "wall_speedup": 1.0049
+              },
+              "paired_ratio": null,
+              "sandboxed": true,
+              "seed": "15244559177908103131",
+              "status": "valid",
+              "value": 1.0
+            }
+          ],
+          "stage": "baseline",
+          "status": "baseline",
+          "value": 1.0
+        },
+        {
+          "at": "2026-09-30T17:03:08Z",
+          "by": "Ryun1",
+          "commit": "254a9e5b3234d04695903390ec641447e8956b24",
+          "diff": null,
+          "min_improvement_bips": null,
+          "model": "",
+          "page": "pedersen/s/254a9e5b3234d04695903390ec641447e8956b24.html",
+          "reason": "verify failed",
+          "record_before": null,
+          "runs": [
+            {
+              "host": "github-actions Linux 20260920.314.1; linux x86_64; AMD EPYC 7763 64-Core Processor; 2 cpus",
+              "metrics": {},
+              "paired_ratio": null,
+              "sandboxed": true,
+              "seed": "9081537064128365756",
+              "status": "rejected",
+              "value": null
+            }
+          ],
+          "stage": "pr",
+          "status": "rejected",
+          "value": null
+        }
+      ],
+      "baseline": {
+        "at": "2026-09-30T18:54:03Z",
+        "value": 1.0
+      },
+      "board": [
+        {
+          "at": "2026-09-30T19:09:05Z",
+          "commit": "61f0009e252edf3432a78377894ecfed5bfc0062",
+          "delta_pct": 2.37,
+          "model": "",
+          "rank": 1,
+          "solver": "Ryun1",
+          "value": 1.0237309460732131
+        }
+      ],
+      "context": null,
+      "direction": "maximise",
+      "editable": [
+        "candidate/src"
+      ],
+      "family": "perf",
+      "feed": "feeds/pedersen.json",
+      "judging": {
+        "pairing": "two independent runs on main must both clear the bar, or both miss it",
+        "runner": "ubuntu-24.04",
+        "salted_inputs": true,
+        "statistic": "callgrind instruction ratio vs frozen reference; paired wall-time guard (mirrored blocks, rel-MAD)"
+      },
+      "max_bytes": 1048576,
+      "metric": "speedup",
+      "min_improvement_bips": 100,
+      "page": "pedersen/index.html",
+      "prompt": null,
+      "record": {
+        "at": "2026-09-30T19:09:05Z",
+        "by": "Ryun1",
+        "status": "promoted",
+        "value": 1.0237309460732131
+      },
+      "slug": "pedersen",
+      "state": "closed",
+      "status": "closed",
+      "submission_mode": "inplace",
+      "submit_steps": [
+        "Open a PR that changes only files under the editable paths in challenge.toml (candidate/ by default). Anything else is refused, as are symlinks and submodules.",
+        "CI verifies and scores it and comments the result. That score is a claim.",
+        "A maintainer merges; a clean re-run on main with a fresh seed decides the record and appends it to results.jsonl. Rejected and slower attempts are recorded too."
+      ],
+      "summary": null,
+      "targets": [],
+      "threat_model": [
+        {
+          "items": [
+            "Finite or reusable inputs (is the input set fresh per run? how many?): each verify run draws 50,000 fresh input pairs from the harness seed (CB_SEED), which is chosen after the build and recorded afterwards. There are also 82 fixed edge cases: every pair of {0, 1, 2, p−2, p−1, 2^248−1, 2^248, 2^248+1, 2^251}, plus the crypto-cpp vector.",
+            "Caching or precomputation (can a table or memo pay off without knowing the seed?): memoising outputs can't pay off, because inputs are unknown until run time. Larger precomputed point tables are legitimate optimisation. They are bounded by max_bytes (1 MiB for candidate/src), and one-time table initialisation is counted in the score.",
+            "Reading the reference, oracle, seed or expected output: the token policy bans fs, env, include*!, #[path], extern and process. The frozen candidate/Cargo.toml allows no dependencies, so the candidate can't link the oracle crates.",
+            "Timing tricks (detecting the benchmark, doing less work when measured): the score is an instruction count on the same workload for both sides. no_mangle/link are banned, so the measured region (cb_measured) can't be redefined. The wall-time guard catches changes that cut instructions but lose time.",
+            "Writing the score file directly, or editing anything outside the editable paths: only candidate/src is editable. The PR gate refuses everything else, plus symlinks and gitlinks. Scores are recomputed on main by the promotion re-run."
+          ],
+          "title": "How could a wrong answer pass the verifier?"
+        },
+        {
+          "items": [
+            "Who reviews: the challenge owner diffs the candidate against the baseline and re-runs verify with extra seeds before the record stands."
+          ],
+          "title": "What does a large outlier (+100%) trigger?"
+        }
+      ],
+      "title": "Pedersen hash on the STARK curve (cairo-vm builtin path)",
+      "to_beat": 1.0339682555339453,
+      "to_beat_strict": false
     }
   ],
-  "generated_at": "2026-12-05T08:58:18Z",
-  "site_schema_version": 1
+  "generated_at": "2026-12-05T09:02:48Z",
+  "site": {
+    "accent": "#0f6b7a",
+    "accent_dark": "#5cc3d1",
+    "intro": "Open optimisation challenges for Cardano infrastructure, judged by CI. Every attempt is recorded; a record stands only when two runs on main agree.",
+    "repo": null,
+    "title": "Auto-research challenges"
+  },
+  "site_schema_version": 1,
+  "upcoming": []
 }

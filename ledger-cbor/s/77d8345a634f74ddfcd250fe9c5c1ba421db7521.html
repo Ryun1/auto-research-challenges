@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light dark"><meta name="description" content="Make cardano-ledger decode real mainnet Conway transactions in fewer instructions, without changing what it decodes or what it rejects. The editable code is the src/ of the decoding stack: cardano-ledger-binary (the Decoder monad, Annotator, coders, primitives), cardano-ledger-core and the era packages from Shelley to Conway (the per-field instances, MaryValue, BabbageTxOut, the Conway tx body...)."><title>77d8345: ledger-cbor: Auto-research challenges</title><link rel="icon" href="data:,"><link rel="preload" href="../../assets/instrument-sans.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/style.css"><link rel="stylesheet" href="../../assets/accent.css"><script src="../../assets/lib.js" defer></script><script src="../../assets/enhance.js" defer></script></head><body data-root="../../"><a href="#main" class="skip">Skip to content</a><header class="site-header"><a href="../../index.html" class="site-title">Auto-research challenges</a><button type="button" class="theme" hidden="" aria-label="Theme: switch light or dark">Theme</button></header><nav aria-label="Breadcrumb" class="crumbs"><ol><li><a href="../../index.html"><bdi>Auto-research challenges</bdi></a></li><li><a href="../../ledger-cbor/index.html"><bdi>Cardano ledger: faster Conway CBOR decoding (cardano-ledger, Haskell)</bdi></a></li><li><span aria-current="page"><bdi>77d8345</bdi></span></li></ol></nav><main id="main" tabindex="-1"><h1>PR check 77d8345</h1><p class="sub-id"><code>77d8345a634f74ddfcd250fe9c5c1ba421db7521</code> <span class="out out-wait"><span aria-hidden="true">◌</span> Claims a record</span></p><section id="verdict" aria-label="Verdict"><p class="verdict">Claims a record at the pull request; only the two runs on main decide. Decisions on main are separate rows in <a href="../../ledger-cbor/index.html#attempts">Attempts</a>.</p></section><section id="facts"><h2>Facts</h2><dl class="facts"><dt>Author</dt><dd><a href="https://github.com/Ryun1" rel="noopener noreferrer"><bdi>Ryun1</bdi></a></dd><dt>Commit</dt><dd><code>77d8345a634f74ddfcd250fe9c5c1ba421db7521</code></dd><dt>Date</dt><dd><time datetime="2026-12-04T21:27:58Z">2026-12-04 21:27 UTC</time></dd></dl></section><section id="runs"><h2>Runs</h2><div class="table-wrap" tabindex="0" role="region" aria-labelledby="runs-1"><table class="runs stack" role="table"><caption id="runs-1">PR check, <time datetime="2026-12-04T21:27:58Z">2026-12-04 21:27 UTC</time>: Claims a record</caption><thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">Run</th><th scope="col" role="columnheader">Value</th><th scope="col" role="columnheader">Seed</th><th scope="col" role="columnheader">Sandboxed</th><th scope="col" role="columnheader">Paired ratio</th><th scope="col" role="columnheader"><bdi>guard</bdi></th><th scope="col" role="columnheader"><bdi>instructions</bdi></th><th scope="col" role="columnheader"><bdi>n</bdi></th><th scope="col" role="columnheader"><bdi>reference_instructions</bdi></th><th scope="col" role="columnheader"><bdi>speedup</bdi></th><th scope="col" role="columnheader"><bdi>wall_attempts</bdi></th><th scope="col" role="columnheader"><bdi>wall_cross_block</bdi></th><th scope="col" role="columnheader"><bdi>wall_rel_mad_candidate</bdi></th><th scope="col" role="columnheader"><bdi>wall_rel_mad_reference</bdi></th><th scope="col" role="columnheader"><bdi>wall_speedup</bdi></th></tr></thead><tbody role="rowgroup"><tr role="row"><th scope="row" role="rowheader">1</th><td class="num" role="cell" data-label="Value">1.596×</td><td role="cell" data-label="Seed"><code>10081463736658013208</code></td><td role="cell" data-label="Sandboxed">yes</td><td class="num" role="cell" data-label="Paired ratio">–</td><td class="num" role="cell" data-label="guard"><bdi>pass</bdi></td><td class="num" role="cell" data-label="instructions">69,736,805</td><td class="num" role="cell" data-label="n">800</td><td class="num" role="cell" data-label="reference_instructions">111,312,380</td><td class="num" role="cell" data-label="speedup">1.596×</td><td class="num" role="cell" data-label="wall_attempts">1</td><td class="num" role="cell" data-label="wall_cross_block">0.0187</td><td class="num" role="cell" data-label="wall_rel_mad_candidate">0.0066</td><td class="num" role="cell" data-label="wall_rel_mad_reference">0.002</td><td class="num" role="cell" data-label="wall_speedup">1.8806</td></tr></tbody></table></div></section><section id="diff"><h2>The change</h2><p class="raw"><a href="../../diffs/ledger-cbor/77d8345a634f74ddfcd250fe9c5c1ba421db7521.patch">Raw patch</a></p><p class="diff-total">1 file: +32 −22 lines, counted over the whole patch.</p><ul class="diff-files"><li><a href="#f0"><span class="diff-name">challenges/ledger-cbor/candidate/cardano-ledger-binary/src/Cardano/Ledger/Binary/Decoding/Decoder.hs</span></a> <span class="diff-stat"><span class="diff-add">+32</span> <span class="diff-del">−22</span></span></li></ul><details open="" id="f0" class="diff-file"><summary><span class="diff-name">challenges/ledger-cbor/candidate/cardano-ledger-binary/src/Cardano/Ledger/Binary/Decoding/Decoder.hs</span> <span class="diff-stat"><span class="diff-add">+32</span> <span class="diff-del">−22</span></span></summary><pre class="diff"><span class="dl dl-meta">diff --git a/challenges/ledger-cbor/candidate/cardano-ledger-binary/src/Cardano/Ledger/Binary/Decoding/Decoder.hs b/challenges/ledger-cbor/candidate/cardano-ledger-binary/src/Cardano/Ledger/Binary/Decoding/Decoder.hs</span>
+<span class="dl dl-meta">index 8d341c5..31cefa5 100644</span>
+<span class="dl dl-meta">--- a/challenges/ledger-cbor/candidate/cardano-ledger-binary/src/Cardano/Ledger/Binary/Decoding/Decoder.hs</span>
+<span class="dl dl-meta">+++ b/challenges/ledger-cbor/candidate/cardano-ledger-binary/src/Cardano/Ledger/Binary/Decoding/Decoder.hs</span>
+<span class="dl dl-hunk">@@ -329,6 +329,13 @@ data Decoder s a = Decoder</span>
+<span class="dl dl-ctx"> </span>
+<span class="dl dl-ctx"> -- | Outcome of a direct decoder: the offset after the value and the value, or</span>
+<span class="dl dl-ctx"> -- no answer.</span>
+<span class="dl dl-add">+--</span>
+<span class="dl dl-add">+-- A direct form that answers with the offset it was given takes that offset</span>
+<span class="dl dl-add">+-- with a bang pattern. It is always an evaluated `Int` (the start of the input</span>
+<span class="dl dl-add">+-- or the offset of an earlier `DOk`), but GHC cannot know that of a lambda-bound</span>
+<span class="dl dl-add">+-- argument, so without the bang `pure (DOk off x)` allocates a thunk for the</span>
+<span class="dl dl-add">+-- `DOk` (its offset is a strict field) that the caller enters at once. Only the</span>
+<span class="dl dl-add">+-- offset is forced: the value field stays as lazy as it was.</span>
+<span class="dl dl-ctx"> data DRes a</span>
+<span class="dl dl-ctx">   = DOk !Int a</span>
+<span class="dl dl-ctx">   | DBail</span>
+<span class="dl dl-hunk">@@ -363,7 +370,7 @@ instance Functor (Decoder s) where</span>
+<span class="dl dl-ctx">   {-# INLINE (&lt;$) #-}</span>
+<span class="dl dl-ctx"> </span>
+<span class="dl dl-ctx"> instance Applicative (Decoder s) where</span>
+<span class="dl dl-del">-  pure x = Decoder (\_ _ -&gt; pure x) (\_ _ off -&gt; pure (DOk off x))</span>
+<span class="dl dl-add">+  pure x = Decoder (\_ _ -&gt; pure x) (\_ _ !off -&gt; pure (DOk off x))</span>
+<span class="dl dl-ctx">   {-# INLINE pure #-}</span>
+<span class="dl dl-ctx">   Decoder fc fd &lt;*&gt; dx =</span>
+<span class="dl dl-ctx">     Decoder</span>
+<span class="dl dl-hunk">@@ -423,7 +430,7 @@ fromPlainDecoder d = Decoder (\_ _ -&gt; d) (\_ bs off -&gt; bridgePlainDecoder d bs o</span>
+<span class="dl dl-ctx"> -- same value as it would have in the middle of the whole input. Anything else</span>
+<span class="dl dl-ctx"> -- (a failure, or a request for more input than the chunk holds) is `DBail`.</span>
+<span class="dl dl-ctx"> bridgePlainDecoder :: C.Decoder s a -&gt; ByteString -&gt; Int -&gt; ST s (DRes a)</span>
+<span class="dl dl-del">-bridgePlainDecoder d bs off =</span>
+<span class="dl dl-add">+bridgePlainDecoder d bs !off =</span>
+<span class="dl dl-ctx">   deserialiseIncremental d &gt;&gt;= \case</span>
+<span class="dl dl-ctx">     Done _ _ x -&gt; pure (DOk off x)</span>
+<span class="dl dl-ctx">     Fail _ _ failure -&gt; pure (bridgeFailed failure)</span>
+<span class="dl dl-hunk">@@ -431,7 +438,7 @@ bridgePlainDecoder d bs off =</span>
+<span class="dl dl-ctx">       | off &gt;= BS.length bs -&gt; pure DBail</span>
+<span class="dl dl-ctx">       | otherwise -&gt;</span>
+<span class="dl dl-ctx">           k (Just (BS.drop off bs)) &gt;&gt;= \case</span>
+<span class="dl dl-del">-            Done _ consumed x -&gt; pure (DOk (off + fromIntegral consumed) x)</span>
+<span class="dl dl-add">+            Done _ consumed x -&gt; let !off&#39; = off + fromIntegral consumed in pure (DOk off&#39; x)</span>
+<span class="dl dl-ctx">             Fail _ _ failure -&gt; pure (bridgeFailed failure)</span>
+<span class="dl dl-ctx">             Partial _ -&gt; pure DBail</span>
+<span class="dl dl-ctx"> {-# NOINLINE bridgePlainDecoder #-}</span>
+<span class="dl dl-hunk">@@ -740,7 +747,7 @@ getOriginalBytes =</span>
+<span class="dl dl-ctx">           Just bsl -&gt; pure bsl</span>
+<span class="dl dl-ctx">     )</span>
+<span class="dl dl-ctx">     -- The direct form only ever runs over the whole original input, held in one chunk.</span>
+<span class="dl dl-del">-    (\_ bs off -&gt; let !original = BSL.fromStrict bs in pure (DOk off original))</span>
+<span class="dl dl-add">+    (\_ bs !off -&gt; let !original = BSL.fromStrict bs in pure (DOk off original))</span>
+<span class="dl dl-ctx"> </span>
+<span class="dl dl-ctx"> -- | This is the message that will be reported by `getOriginalBytes` when original bytes are not</span>
+<span class="dl dl-ctx"> -- provided. It is defined as a separate biding for testing.</span>
+<span class="dl dl-hunk">@@ -759,7 +766,7 @@ originalBytesExpectedFailureMessage =</span>
+<span class="dl dl-ctx"> -- &gt;&gt;&gt; decodeFullDecoder (natVersion @3) &quot;Version&quot; getDecoderVersion &quot;&quot;</span>
+<span class="dl dl-ctx"> -- Right (Version 3)</span>
+<span class="dl dl-ctx"> getDecoderVersion :: Decoder s Version</span>
+<span class="dl dl-del">-getDecoderVersion = Decoder (\_ -&gt; pure) (\v _ off -&gt; pure (DOk off v))</span>
+<span class="dl dl-add">+getDecoderVersion = Decoder (\_ -&gt; pure) (\v _ !off -&gt; pure (DOk off v))</span>
+<span class="dl dl-ctx"> {-# INLINE getDecoderVersion #-}</span>
+<span class="dl dl-ctx"> </span>
+<span class="dl dl-ctx"> -- | Conditionally choose the newer or older decoder, depending on the current</span>
+<span class="dl dl-hunk">@@ -2249,7 +2256,7 @@ peekTokenType = directPeek C.peekTokenType dTokenType</span>
+<span class="dl dl-ctx"> {-# INLINE peekTokenType #-}</span>
+<span class="dl dl-ctx"> </span>
+<span class="dl dl-ctx"> liftST :: ST s a -&gt; Decoder s a</span>
+<span class="dl dl-del">-liftST st = Decoder (\_ _ -&gt; C.liftST st) (\_ _ off -&gt; st &gt;&gt;= \x -&gt; pure (DOk off x))</span>
+<span class="dl dl-add">+liftST st = Decoder (\_ _ -&gt; C.liftST st) (\_ _ !off -&gt; st &gt;&gt;= \x -&gt; pure (DOk off x))</span>
+<span class="dl dl-ctx"> {-# INLINE liftST #-}</span>
+<span class="dl dl-ctx"> </span>
+<span class="dl dl-ctx"> --------------------------------------------------------------------------------</span>
+<span class="dl dl-hunk">@@ -2299,31 +2306,34 @@ dArg bs p ai</span>
+<span class="dl dl-ctx"> {-# INLINE dArg #-}</span>
+<span class="dl dl-ctx"> </span>
+<span class="dl dl-ctx"> -- | The 2, 4 and 8 byte arguments (additional info 25, 26, 27) of `dArg`, kept out</span>
+<span class="dl dl-del">--- of line so that inlining the token readers copies only the short cases.</span>
+<span class="dl dl-add">+-- of line so that inlining the token readers copies only the short cases. Out of</span>
+<span class="dl dl-add">+-- line, a lazy value field would always be allocated as a thunk, so the argument is</span>
+<span class="dl dl-add">+-- computed first.</span>
+<span class="dl dl-ctx"> dArgWide :: ByteString -&gt; Int -&gt; Word8 -&gt; DRes Word64</span>
+<span class="dl dl-ctx"> dArgWide bs p ai</span>
+<span class="dl dl-del">-  | ai == 25 = if rest &gt;= 3 then DOk (p + 3) ((b 1 `shiftL` 8) .|. b 2) else DBail</span>
+<span class="dl dl-add">+  | ai == 25 =</span>
+<span class="dl dl-add">+      if rest &gt;= 3</span>
+<span class="dl dl-add">+        then let !w = (b 1 `shiftL` 8) .|. b 2 in DOk (p + 3) w</span>
+<span class="dl dl-add">+        else DBail</span>
+<span class="dl dl-ctx">   | ai == 26 =</span>
+<span class="dl dl-ctx">       if rest &gt;= 5</span>
+<span class="dl dl-ctx">         then</span>
+<span class="dl dl-del">-          DOk</span>
+<span class="dl dl-del">-            (p + 5)</span>
+<span class="dl dl-del">-            ((b 1 `shiftL` 24) .|. (b 2 `shiftL` 16) .|. (b 3 `shiftL` 8) .|. b 4)</span>
+<span class="dl dl-add">+          let !w = (b 1 `shiftL` 24) .|. (b 2 `shiftL` 16) .|. (b 3 `shiftL` 8) .|. b 4</span>
+<span class="dl dl-add">+           in DOk (p + 5) w</span>
+<span class="dl dl-ctx">         else DBail</span>
+<span class="dl dl-ctx">   | ai == 27 =</span>
+<span class="dl dl-ctx">       if rest &gt;= 9</span>
+<span class="dl dl-ctx">         then</span>
+<span class="dl dl-del">-          DOk</span>
+<span class="dl dl-del">-            (p + 9)</span>
+<span class="dl dl-del">-            ( (b 1 `shiftL` 56)</span>
+<span class="dl dl-del">-                .|. (b 2 `shiftL` 48)</span>
+<span class="dl dl-del">-                .|. (b 3 `shiftL` 40)</span>
+<span class="dl dl-del">-                .|. (b 4 `shiftL` 32)</span>
+<span class="dl dl-del">-                .|. (b 5 `shiftL` 24)</span>
+<span class="dl dl-del">-                .|. (b 6 `shiftL` 16)</span>
+<span class="dl dl-del">-                .|. (b 7 `shiftL` 8)</span>
+<span class="dl dl-del">-                .|. b 8</span>
+<span class="dl dl-del">-            )</span>
+<span class="dl dl-add">+          let !w =</span>
+<span class="dl dl-add">+                (b 1 `shiftL` 56)</span>
+<span class="dl dl-add">+                  .|. (b 2 `shiftL` 48)</span>
+<span class="dl dl-add">+                  .|. (b 3 `shiftL` 40)</span>
+<span class="dl dl-add">+                  .|. (b 4 `shiftL` 32)</span>
+<span class="dl dl-add">+                  .|. (b 5 `shiftL` 24)</span>
+<span class="dl dl-add">+                  .|. (b 6 `shiftL` 16)</span>
+<span class="dl dl-add">+                  .|. (b 7 `shiftL` 8)</span>
+<span class="dl dl-add">+                  .|. b 8</span>
+<span class="dl dl-add">+           in DOk (p + 9) w</span>
+<span class="dl dl-ctx">         else DBail</span>
+<span class="dl dl-ctx">   | otherwise = DBail</span>
+<span class="dl dl-ctx">   where</span></pre></details></section></main><footer class="site-footer"><p>Generated <time datetime="2026-12-05T09:02:48Z">2026-12-05T09:02:48Z</time>.</p></footer></body></html>
