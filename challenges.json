@@ -3,7 +3,7 @@
     {
       "at": "2026-12-04T23:10:34Z",
       "by": "ptrdsh",
-      "page": "ledger-cbor/s/c365181c62898e047ecbeb19f803bac3da8fe6d7.html",
+      "commit": "c365181c62898e047ecbeb19f803bac3da8fe6d7",
       "slug": "ledger-cbor",
       "stage": "promotion",
       "status": "promoted",
@@ -12,7 +12,7 @@
     {
       "at": "2026-12-04T21:27:58Z",
       "by": "Ryun1",
-      "page": "ledger-cbor/s/77d8345a634f74ddfcd250fe9c5c1ba421db7521.html",
+      "commit": "77d8345a634f74ddfcd250fe9c5c1ba421db7521",
       "slug": "ledger-cbor",
       "stage": "pr",
       "status": "valid_claim_better",
@@ -21,8 +21,8 @@
     {
       "at": "2026-11-20T14:16:42Z",
       "by": "Ryun1",
+      "commit": "def74674377878f0d06ebfb222540b8f5e954fbf",
       "former_record": true,
-      "page": "ledger-cbor/s/def74674377878f0d06ebfb222540b8f5e954fbf.html",
       "slug": "ledger-cbor",
       "stage": "promotion",
       "status": "promoted",
@@ -31,7 +31,7 @@
     {
       "at": "2026-11-20T13:11:32Z",
       "by": "Ryun1",
-      "page": "ledger-cbor/s/60ce08783bd4fe87231583c80e24629a25951eca.html",
+      "commit": "60ce08783bd4fe87231583c80e24629a25951eca",
       "slug": "ledger-cbor",
       "stage": "pr",
       "status": "valid_claim_better",
@@ -40,8 +40,8 @@
     {
       "at": "2026-11-19T18:43:12Z",
       "by": "Ryun1",
+      "commit": "eb4318645592a69d7e4393078568b9e1a0f5f837",
       "former_record": true,
-      "page": "ledger-cbor/s/eb4318645592a69d7e4393078568b9e1a0f5f837.html",
       "slug": "ledger-cbor",
       "stage": "promotion",
       "status": "promoted",
@@ -50,7 +50,7 @@
     {
       "at": "2026-11-19T17:18:15Z",
       "by": "Ryun1",
-      "page": "ledger-cbor/s/08a7da0d4a13b814df8e03dbd111c4ee447ec43b.html",
+      "commit": "08a7da0d4a13b814df8e03dbd111c4ee447ec43b",
       "slug": "ledger-cbor",
       "stage": "pr",
       "status": "valid_claim_better",
@@ -59,8 +59,8 @@
     {
       "at": "2026-11-16T00:24:32Z",
       "by": "Ryun1",
+      "commit": "80a6f2c69bdd84397003927100aab7135bbd8d1f",
       "former_record": true,
-      "page": "ledger-cbor/s/80a6f2c69bdd84397003927100aab7135bbd8d1f.html",
       "slug": "ledger-cbor",
       "stage": "promotion",
       "status": "promoted",
@@ -69,7 +69,7 @@
     {
       "at": "2026-11-15T23:00:21Z",
       "by": "Ryun1",
-      "page": "ledger-cbor/s/7e51a48b5277e0863d2838dcbcb1454bd663819f.html",
+      "commit": "7e51a48b5277e0863d2838dcbcb1454bd663819f",
       "slug": "ledger-cbor",
       "stage": "pr",
       "status": "valid_claim_better",
@@ -78,7 +78,7 @@
     {
       "at": "2026-11-14T19:48:06Z",
       "by": "Ryun1",
-      "page": "ledger-cbor/s/7e51a48b5277e0863d2838dcbcb1454bd663819f.html",
+      "commit": "7e51a48b5277e0863d2838dcbcb1454bd663819f",
       "slug": "ledger-cbor",
       "stage": "pr",
       "status": "infra_failed",
@@ -87,7 +87,7 @@
     {
       "at": "2026-11-14T18:28:37Z",
       "by": "Ryun1",
-      "page": "ledger-cbor/s/7e51a48b5277e0863d2838dcbcb1454bd663819f.html",
+      "commit": "7e51a48b5277e0863d2838dcbcb1454bd663819f",
       "slug": "ledger-cbor",
       "stage": "pr",
       "status": "infra_failed",
@@ -96,7 +96,7 @@
     {
       "at": "2026-11-14T18:08:51Z",
       "by": "Ryun1",
-      "page": "ledger-cbor/s/7e51a48b5277e0863d2838dcbcb1454bd663819f.html",
+      "commit": "7e51a48b5277e0863d2838dcbcb1454bd663819f",
       "slug": "ledger-cbor",
       "stage": "pr",
       "status": "infra_failed",
@@ -105,7 +105,7 @@
     {
       "at": "2026-11-13T18:35:29Z",
       "by": "Ryun1",
-      "page": "ledger-cbor/s/92e5bfd507f8895bfcf2c74360f99e16405adba6.html",
+      "commit": "92e5bfd507f8895bfcf2c74360f99e16405adba6",
       "slug": "ledger-cbor",
       "stage": "promotion",
       "status": "rejected",
@@ -114,7 +114,7 @@
     {
       "at": "2026-11-13T17:16:03Z",
       "by": "Ryun1",
-      "page": "ledger-cbor/s/93ef03b59087ef088f47eb7812da8210acc681e0.html",
+      "commit": "93ef03b59087ef088f47eb7812da8210acc681e0",
       "slug": "ledger-cbor",
       "stage": "pr",
       "status": "valid_claim_better",
@@ -123,8 +123,8 @@
     {
       "at": "2026-11-13T11:56:39Z",
       "by": "Ryun1",
+      "commit": "84ef7a006e0db0b1363610e52d505acc81081050",
       "former_record": true,
-      "page": "ledger-cbor/s/84ef7a006e0db0b1363610e52d505acc81081050.html",
       "slug": "ledger-cbor",
       "stage": "promotion",
       "status": "promoted",
@@ -133,7 +133,7 @@
     {
       "at": "2026-11-13T11:10:52Z",
       "by": "Ryun1",
-      "page": "ledger-cbor/s/91ce366113f672ecba60d3d08fca848f783e8a3f.html",
+      "commit": "91ce366113f672ecba60d3d08fca848f783e8a3f",
       "slug": "ledger-cbor",
       "stage": "pr",
       "status": "valid_claim_better",
@@ -197,7 +197,10 @@
           "unit": "MiB"
         }
       ],
+      "budget": [],
       "context": {
+        "agent_prompt": "",
+        "budget": [],
         "calls": {
           "basis": "A transaction cannot be built until its inputs are chosen, so selection runs every time a wallet pays.",
           "source": "CIP-2 (coin selection is the step that chooses a transaction's inputs and change)",
@@ -211,6 +214,11 @@
           "Protocol parameters change through on-chain governance; these use the documented mainnet values.",
           "change-privacy is declared by submitters, never checked."
         ],
+        "checks": [],
+        "cost": null,
+        "diagram": "",
+        "diagram_caption": "",
+        "diagram_title": "",
         "flow": [
           {
             "detail": "Payments to the wallet, and withdrawn staking rewards, become UTxOs, some of them small.",
@@ -238,14 +246,22 @@
             "this_challenge": false
           }
         ],
+        "headline": "",
+        "judge_note": "",
         "metrics": [],
+        "name": "",
         "one_line": "Choose which coins a Cardano wallet spends for each payment, and what change it keeps.",
+        "params": "",
+        "plain": [],
+        "rules": [],
+        "scoring": null,
         "sources": [
           "CIP-2, Coin Selection Algorithms for Cardano: https://cips.cardano.org/cip/CIP-0002",
           "Cardano protocol parameters reference guide (txFeePerByte 44, txFeeFixed 155381, utxoCostPerByte 4310, maxTxSize 16384): https://docs.cardano.org/about-cardano/explore-more/parameter-guide",
           "Accepted results: feeds/coin-select.json on this site"
         ],
         "stakes": "Every Cardano wallet runs coin selection for every payment it makes. The choice sets the fee paid now and the shape of the wallet left behind. Among the goals of CIP-2, the Cardano standard for it: limit the dust that builds up in the UTxO set, and keep outputs that let future payments be made with few inputs. It also notes that putting all change into one output is widely considered bad for privacy. These pull against each other, so there is no single best answer, only trade-offs worth mapping.",
+        "title": "",
         "value_levers": [
           {
             "is_estimate": false,
@@ -284,6 +300,7 @@
           "status": "deferred"
         }
       ],
+      "cost": null,
       "directions": [
         {
           "name": "largest-first",
@@ -311,6 +328,11 @@
           ]
         }
       ],
+      "display": {
+        "headline": "Choose which coins a Cardano wallet spends for each payment, and what change it keeps.",
+        "name": "coin-select",
+        "title": "Cardano UTxO coin selection, mapped not raced"
+      },
       "feed": "feeds/coin-select.json",
       "outcomes": [
         {
@@ -357,6 +379,7 @@
         }
       ],
       "page": "coin-select/index.html",
+      "patch_mode": false,
       "prompt": "# Prompt for coin-select\n\nYou are working on the research challenge `coin-select`: Cardano UTxO coin selection\n(CIP-2). Read `contracts/wallet/INTERFACE.md` and `contracts/wallet/CHOICES.md`, then\n`DIRECTIONS.md` (what has been tried, what is open and the cheapest test for each\nopen idea), `submissions/` and `taxonomy.toml`. The baseline is a Python largest-first.\n\nCreate ONE new directory `submissions/<id>/` and change nothing else. It needs a\n`submission.toml`, an executable `build.sh` that leaves an executable `./select`, and\nyour code; see `SUBMITTING.md` for the fields. Either start a new direction (random\nimprove, branch and bound, consolidation policies, ...) or copy an accepted\nsubmission's directory and build on it. Declare novelty honestly: porting an accepted\nsubmission to another language, or retuning its constants or seed, is `builds-on`,\nnot a new direction. You choose which axes in `challenge.toml` to push (fees, dust,\ninputs per transaction, latency, memory): they are measured, recorded and never\nranked or combined, so a trade-off is a fine result. Before measuring, write your\nhypothesis and the axes you expect to move in `submission.toml` (`hypothesis`,\n`expected`; see `SUBMITTING.md`). If the measurement refutes it, submit anyway and\nsay so: that is a result. Run the judge locally (see `README.md`) before opening a\nPR.",
       "properties": [
         {
@@ -1286,7 +1309,6 @@
           "diff": null,
           "min_improvement_bips": null,
           "model": "",
-          "page": "golomb-14/s/096e471ba41714dc53535fab05468837c3e1553d.html",
           "reason": "181 does not beat 127 by 0",
           "record_before": 127.0,
           "runs": [
@@ -1324,7 +1346,6 @@
           "diff": null,
           "min_improvement_bips": null,
           "model": "",
-          "page": "golomb-14/s/b81a3691bb7c4ac7cdfc2641a909758059aa6629.html",
           "reason": "181 does not beat 127 by 0",
           "record_before": 127.0,
           "runs": [
@@ -1351,7 +1372,6 @@
           "diff": "diffs/golomb-14/ccc47418cbd4fa553dc562428ac7c61e673653b7.patch",
           "min_improvement_bips": null,
           "model": "",
-          "page": "golomb-14/s/ccc47418cbd4fa553dc562428ac7c61e673653b7.html",
           "reason": "127 beats 181 by >= 0",
           "record_before": 181.0,
           "runs": [
@@ -1389,7 +1409,6 @@
           "diff": "diffs/golomb-14/81ef2713677cf278911257c704acaa5d779d4e61.patch",
           "min_improvement_bips": null,
           "model": "",
-          "page": "golomb-14/s/81ef2713677cf278911257c704acaa5d779d4e61.html",
           "reason": "claims 127 vs record 181; promotion decides",
           "record_before": 181.0,
           "runs": [
@@ -1416,7 +1435,6 @@
           "diff": null,
           "min_improvement_bips": null,
           "model": "",
-          "page": null,
           "reason": "",
           "record_before": null,
           "runs": [
@@ -1463,8 +1481,14 @@
           "value": 127.0
         }
       ],
+      "budget": [],
       "context": null,
+      "cost": null,
       "direction": "minimise",
+      "display": {
+        "name": "golomb-14",
+        "title": "golomb-14"
+      },
       "editable": [
         "candidate/"
       ],
@@ -1480,6 +1504,7 @@
       "metric": "length",
       "min_improvement_bips": 0,
       "page": "golomb-14/index.html",
+      "patch_mode": false,
       "prompt": null,
       "record": {
         "at": "2026-09-30T15:46:42Z",
@@ -1487,6 +1512,7 @@
         "status": "promoted",
         "value": 127.0
       },
+      "rules_file": false,
       "slug": "golomb-14",
       "state": "closed",
       "status": "closed",
@@ -1530,7 +1556,6 @@
           "diff": "diffs/ledger-cbor/c365181c62898e047ecbeb19f803bac3da8fe6d7.patch",
           "min_improvement_bips": null,
           "model": "",
-          "page": "ledger-cbor/s/c365181c62898e047ecbeb19f803bac3da8fe6d7.html",
           "reason": "candidate/record = 1.0211453723953268 on the same samples (bar 0.01)",
           "record_before": 1.5677011091813022,
           "runs": [
@@ -1586,7 +1611,6 @@
           "diff": "diffs/ledger-cbor/77d8345a634f74ddfcd250fe9c5c1ba421db7521.patch",
           "min_improvement_bips": null,
           "model": "",
-          "page": "ledger-cbor/s/77d8345a634f74ddfcd250fe9c5c1ba421db7521.html",
           "reason": "claims 1.596178373815663 vs record 1.5677011091813022; promotion decides",
           "record_before": 1.5677011091813022,
           "runs": [
@@ -1622,7 +1646,6 @@
           "diff": "diffs/ledger-cbor/def74674377878f0d06ebfb222540b8f5e954fbf.patch",
           "min_improvement_bips": null,
           "model": "",
-          "page": "ledger-cbor/s/def74674377878f0d06ebfb222540b8f5e954fbf.html",
           "reason": "candidate/record = 1.1488176011279494 on the same samples (bar 0.01)",
           "record_before": 1.4002637165382688,
           "runs": [
@@ -1678,7 +1701,6 @@
           "diff": "diffs/ledger-cbor/60ce08783bd4fe87231583c80e24629a25951eca.patch",
           "min_improvement_bips": null,
           "model": "",
-          "page": "ledger-cbor/s/60ce08783bd4fe87231583c80e24629a25951eca.html",
           "reason": "claims 1.578142030191905 vs record 1.4002637165382688; promotion decides",
           "record_before": 1.4002637165382688,
           "runs": [
@@ -1714,7 +1736,6 @@
           "diff": "diffs/ledger-cbor/eb4318645592a69d7e4393078568b9e1a0f5f837.patch",
           "min_improvement_bips": null,
           "model": "",
-          "page": "ledger-cbor/s/eb4318645592a69d7e4393078568b9e1a0f5f837.html",
           "reason": "candidate/record = 1.0412552453292703 on the same samples (bar 0.01)",
           "record_before": 1.3507871794243989,
           "runs": [
@@ -1770,7 +1791,6 @@
           "diff": "diffs/ledger-cbor/08a7da0d4a13b814df8e03dbd111c4ee447ec43b.patch",
           "min_improvement_bips": null,
           "model": "",
-          "page": "ledger-cbor/s/08a7da0d4a13b814df8e03dbd111c4ee447ec43b.html",
           "reason": "claims 1.3925818193275807 vs record 1.3507871794243989; promotion decides",
           "record_before": 1.3507871794243989,
           "runs": [
@@ -1806,7 +1826,6 @@
           "diff": "diffs/ledger-cbor/80a6f2c69bdd84397003927100aab7135bbd8d1f.patch",
           "min_improvement_bips": null,
           "model": "",
-          "page": "ledger-cbor/s/80a6f2c69bdd84397003927100aab7135bbd8d1f.html",
           "reason": "candidate/record = 1.2044310846546236 on the same samples (bar 0.01)",
           "record_before": 1.1326747640764825,
           "runs": [
@@ -1862,7 +1881,6 @@
           "diff": "diffs/ledger-cbor/7e51a48b5277e0863d2838dcbcb1454bd663819f.patch",
           "min_improvement_bips": null,
           "model": "",
-          "page": "ledger-cbor/s/7e51a48b5277e0863d2838dcbcb1454bd663819f.html",
           "reason": "claims 1.389467995099713 vs record 1.1326747640764825; promotion decides",
           "record_before": 1.1326747640764825,
           "runs": [
@@ -1898,7 +1916,6 @@
           "diff": null,
           "min_improvement_bips": null,
           "model": "",
-          "page": "ledger-cbor/s/7e51a48b5277e0863d2838dcbcb1454bd663819f.html",
           "reason": "a run failed for infrastructure reasons",
           "record_before": 1.1326747640764825,
           "runs": [
@@ -1923,7 +1940,6 @@
           "diff": null,
           "min_improvement_bips": null,
           "model": "",
-          "page": "ledger-cbor/s/7e51a48b5277e0863d2838dcbcb1454bd663819f.html",
           "reason": "a run failed for infrastructure reasons",
           "record_before": 1.1326747640764825,
           "runs": [
@@ -1948,7 +1964,6 @@
           "diff": null,
           "min_improvement_bips": null,
           "model": "",
-          "page": "ledger-cbor/s/7e51a48b5277e0863d2838dcbcb1454bd663819f.html",
           "reason": "a run failed for infrastructure reasons",
           "record_before": 1.1326747640764825,
           "runs": [
@@ -1973,7 +1988,6 @@
           "diff": null,
           "min_improvement_bips": null,
           "model": "",
-          "page": "ledger-cbor/s/92e5bfd507f8895bfcf2c74360f99e16405adba6.html",
           "reason": "verify failed",
           "record_before": 1.1326747640764825,
           "runs": [
@@ -2018,7 +2032,6 @@
           "diff": "diffs/ledger-cbor/93ef03b59087ef088f47eb7812da8210acc681e0.patch",
           "min_improvement_bips": null,
           "model": "",
-          "page": "ledger-cbor/s/93ef03b59087ef088f47eb7812da8210acc681e0.html",
           "reason": "claims 1.399597533089562 vs record 1.1326747640764825; promotion decides",
           "record_before": 1.1326747640764825,
           "runs": [
@@ -2054,7 +2067,6 @@
           "diff": "diffs/ledger-cbor/84ef7a006e0db0b1363610e52d505acc81081050.patch",
           "min_improvement_bips": null,
           "model": "",
-          "page": "ledger-cbor/s/84ef7a006e0db0b1363610e52d505acc81081050.html",
           "reason": "candidate/record = 1.1205733975726817 on the same samples (bar 0.01)",
           "record_before": 1.013430150878856,
           "runs": [
@@ -2110,7 +2122,6 @@
           "diff": "diffs/ledger-cbor/91ce366113f672ecba60d3d08fca848f783e8a3f.patch",
           "min_improvement_bips": null,
           "model": "",
-          "page": "ledger-cbor/s/91ce366113f672ecba60d3d08fca848f783e8a3f.html",
           "reason": "claims 1.1053536702693507 vs record 1.013430150878856; promotion decides",
           "record_before": 1.013430150878856,
           "runs": [
@@ -2146,7 +2157,6 @@
           "diff": null,
           "min_improvement_bips": null,
           "model": "",
-          "page": "ledger-cbor/s/b7504c547b96265f051cc9021ac887307c8c865a.html",
           "reason": "independent runs disagree beyond 0.005",
           "record_before": 1.013430150878856,
           "runs": [
@@ -2202,7 +2212,6 @@
           "diff": "diffs/ledger-cbor/df4933b39b945fd220484eec2a9a4345ed93e4b4.patch",
           "min_improvement_bips": null,
           "model": "",
-          "page": "ledger-cbor/s/df4933b39b945fd220484eec2a9a4345ed93e4b4.html",
           "reason": "claims 1.0963363298988489 vs record 1.013430150878856; promotion decides",
           "record_before": 1.013430150878856,
           "runs": [
@@ -2238,7 +2247,6 @@
           "diff": "diffs/ledger-cbor/3bf6967fb8862eb9bd6d8e8c0464cd564133ccbf.patch",
           "min_improvement_bips": null,
           "model": "",
-          "page": "ledger-cbor/s/3bf6967fb8862eb9bd6d8e8c0464cd564133ccbf.html",
           "reason": "candidate/record = 1.0134094110163863 on the same samples (bar 0.01)",
           "record_before": 1.000012450031894,
           "runs": [
@@ -2294,7 +2302,6 @@
           "diff": "diffs/ledger-cbor/dd457e911766e2951f723c245f4ce429f46ab823.patch",
           "min_improvement_bips": null,
           "model": "",
-          "page": "ledger-cbor/s/dd457e911766e2951f723c245f4ce429f46ab823.html",
           "reason": "claims 1.0106992674008914 vs record 1.000012450031894; promotion decides",
           "record_before": 1.000012450031894,
           "runs": [
@@ -2330,7 +2337,6 @@
           "diff": null,
           "min_improvement_bips": null,
           "model": "",
-          "page": "ledger-cbor/s/68e6d8eadcc9e1bdb824cf0d6f066ce6f94a26ba.html",
           "reason": "a run failed for infrastructure reasons",
           "record_before": 1.000012450031894,
           "runs": [
@@ -2384,7 +2390,6 @@
           "diff": "diffs/ledger-cbor/e8d100ec33458bc1c039862f2cf79c9841e5e230.patch",
           "min_improvement_bips": null,
           "model": "",
-          "page": "ledger-cbor/s/e8d100ec33458bc1c039862f2cf79c9841e5e230.html",
           "reason": "claims 1.0134128137894802 vs record 1.000012450031894; promotion decides",
           "record_before": 1.000012450031894,
           "runs": [
@@ -2419,7 +2424,6 @@
           "diff": null,
           "min_improvement_bips": null,
           "model": "",
-          "page": null,
           "reason": "",
           "record_before": null,
           "runs": [
@@ -2527,7 +2531,10 @@
           "value": 1.013430150878856
         }
       ],
+      "budget": [],
       "context": {
+        "agent_prompt": "",
+        "budget": [],
         "calls": {
           "basis": "About 4,320 blocks a day (86,400 one-second slots × activeSlotsCoeff 0.05) × about 10.9 transactions per block (1,633 in 150 uniformly sampled mainnet blocks) ≈ 47,000 transactions a day (our estimate).",
           "source": "Ouroboros Consensus data-flow docs (mempool and block paths); mainnet Shelley genesis; this challenge's corpus",
@@ -2540,6 +2547,11 @@
           "Upstream's test suites for the alonzo, babbage and conway packages are not run on promotion yet (they do not fit the runner's time limits).",
           "pallas decodes into different structures in a different language: its instruction count shows headroom, not a target."
         ],
+        "checks": [],
+        "cost": null,
+        "diagram": "",
+        "diagram_caption": "",
+        "diagram_title": "",
         "flow": [
           {
             "detail": "A wallet submits the transaction to a node (local tx-submission), and nodes pass it to their peers (node-to-node TxSubmission).",
@@ -2567,8 +2579,15 @@
             "this_challenge": false
           }
         ],
+        "headline": "",
+        "judge_note": "",
         "metrics": [],
+        "name": "",
         "one_line": "Make cardano-ledger decode Cardano transactions in fewer CPU instructions, without changing what it accepts.",
+        "params": "",
+        "plain": [],
+        "rules": [],
+        "scoring": null,
         "sources": [
           "cardano-ledger @ 7827506, libs/cardano-ledger-core/src/Cardano/Ledger/MempoolTx/Internal.hs: MempoolTx is 'a top-level transaction as it is received by the mempool'; mempool and block transactions do not share a serialization",
           "cardano-ledger @ 7827506, eras/alonzo/impl/src/Cardano/Ledger/Alonzo/BlockBody/Internal.hs and eras/conway/impl/src/Cardano/Ledger/Conway/BlockBody.hs (BlockBody ConwayEra = AlonzoBlockBody ConwayEra): block bodies decode transaction bodies and witnesses with the same decoders",
@@ -2578,6 +2597,7 @@
           "This challenge's measure run 42721883592 (reference profile and pallas comparison)"
         ],
         "stakes": "Every Conway transaction that reaches a Cardano node arrives as CBOR bytes and is decoded by cardano-ledger before the node can validate it, and its fields are decoded again when the node applies the block that contains it. That decoder sits on consensus-critical code, so a faster decoder is only worth having if it accepts and rejects exactly the same bytes as today's. A Rust decoder decodes the same transactions in about 4.5x fewer instructions, which suggests there is room.",
+        "title": "",
         "value_levers": [
           {
             "is_estimate": false,
@@ -2594,7 +2614,13 @@
         ],
         "why_this_instance": "Each CI run decodes 800 transactions sampled from recent mainnet blocks fetched for that run (protocol version 11, Conway era) as mempool transactions: decodeFullAnnotator into MempoolTx ConwayEra, then fully evaluated. Correctness is checked against the pinned reference on every input, including truncated, bit-flipped, extended and re-tagged mutants. The results say nothing about older eras, ledger-state decoding, the block's own framing or wall time on a running node."
       },
+      "cost": null,
       "direction": "maximise",
+      "display": {
+        "headline": "Make cardano-ledger decode Cardano transactions in fewer CPU instructions, without changing what it accepts.",
+        "name": "ledger-cbor",
+        "title": "Cardano ledger: faster Conway CBOR decoding (cardano-ledger, Haskell)"
+      },
       "editable": [
         "candidate/"
       ],
@@ -2610,6 +2636,7 @@
       "metric": "speedup",
       "min_improvement_bips": 100,
       "page": "ledger-cbor/index.html",
+      "patch_mode": false,
       "prompt": "You are helping me contribute to the ledger-cbor challenge: make cardano-ledger decode real mainnet Conway transactions in fewer CPU instructions, without changing what it decodes or what it rejects. This is the decoder cardano-node runs on every transaction, so a decoder that accepts or rejects anything differently is a consensus bug, not a speedup. Correctness comes first: a faster decoder that differs from the reference anywhere is rejected.\n\nSetup\n- The challenge lives in the private repo github.com/Ryun1/auto-research-challenge-builder, under challenges/ledger-cbor/. I am a collaborator on it. If it is not cloned yet: git clone git@github.com:Ryun1/auto-research-challenge-builder.git\n- Before changing anything, read challenges/ledger-cbor/README.md (goal, scoring, policy) and challenges/ledger-cbor/SUBMITTING.md (the full walkthrough). They are the source of truth. If this prompt and those files disagree, follow the files and tell me.\n- Start from the latest main: git fetch origin && git switch -c <my-github-name>/ledger-cbor-<idea> origin/main\n- Push branches to this repo. Do not fork: a pull request from a fork gets no score comment.\n\nHow it is scored\n- The score is speedup = reference instructions / candidate instructions, counted by Callgrind on a fresh sample of recent mainnet transactions that CI draws after the code is built. A paired wall-time check rejects a change that makes decoding measurably slower.\n- A change counts only if it beats the current record by at least 1%. The record and every earlier attempt are in challenges/ledger-cbor/results.jsonl: read it to see where the bar is and what has been tried.\n- Correct means identical to the reference on every input: the same decoded value, the same re-encoded bytes, the same accept or reject decision on mutated inputs, and nothing left unevaluated that the reference evaluates.\n\nWhat you may change\n- Only existing .hs files under challenges/ledger-cbor/candidate/<package>/src/. No new, deleted or renamed files, and nothing outside candidate/.\n- No new unsafe* functions, FFI, Template Haskell, CPP lines, IO or imports of GHC internals. The Policy section of the README has the exact allowlist. Everything under candidate/ must stay below 4 MiB in total.\n\nWhere to look\n- A profile of the reference shows the editable packages running about a quarter of the instructions directly (mary 9%, binary 6%, babbage, conway and alonzo 5%, core 3%) and the GHC runtime another 38%, much of it closure application and allocation that the shape of the decoders decides. A Rust decoder (pallas) needs about 4.5x fewer instructions on the same transactions, so there is room.\n- One change that scored about 1% as a pull request replaced a decode that went through the Coders interpreter (the MaryValue pair) with a direct decoder. Similar places are worth checking, but treat that as a lead, not a finding: measure.\n- Keep error behaviour and laziness exactly as they are.\n\nHow to work\n1. Pick one idea, small enough to reason about. One idea per pull request.\n2. Make the change, then run the gate. It works on macOS and Linux and needs only git and Rust:\n   cargo build --release && ./target/release/cb gate --base origin/main --head HEAD\n   It must print \"gate ok: ledger-cbor\".\n3. If this machine is Linux with GHC 9.6.7, cabal 3.16 and valgrind, build and measure locally from challenges/ledger-cbor/: ./setup.sh (35+ minutes the first time), then ./build.sh, CB_SEED=1 ./verifier/run and CB_SEED=1 ./bench/run. The build does not work on macOS: skip this step there and let CI build it.\n4. Commit, push the branch and open a pull request against main. In the description say what changed, why the decoder still accepts, rejects and evaluates exactly what it did before, and any numbers you measured.\n5. CI comments the result on the pull request, usually within tens of minutes. Read it and tell me the status and the speedup. \"valid claim better\" means it beats the record by 1% and is ready for the maintainer. \"rejected\" with \"verify failed\" means the output differs from the reference somewhere.\n\nLimits\n- Do not push to main and do not merge the pull request. The maintainer merges, and two fresh runs on main then decide whether it becomes the record.\n- Do not edit the judge, the tests, the workflows or results.jsonl.\n- Report honestly. Local numbers come from a public sample and are only a guide; the score is CI's. If an idea does not pay off, say so and show the numbers instead of tuning until it looks good.\n- Every push to a pull request costs the organisers build time, and the pipeline refuses an account's pushes after 10 in 24 hours. Measure before you push, and ask me before starting a second idea.",
       "record": {
         "at": "2026-12-04T23:10:34Z",
@@ -2617,6 +2644,7 @@
         "status": "promoted",
         "value": 1.6068960924312412
       },
+      "rules_file": false,
       "slug": "ledger-cbor",
       "state": "open",
       "status": "open",
@@ -2674,7 +2702,6 @@
           "diff": null,
           "min_improvement_bips": null,
           "model": "",
-          "page": "pedersen/s/8d1e29ac003b17d8a5e60a6235d904a2a4b3e5fc.html",
           "reason": "verify failed",
           "record_before": 1.0237309460732131,
           "runs": [
@@ -2699,7 +2726,6 @@
           "diff": "diffs/pedersen/61f0009e252edf3432a78377894ecfed5bfc0062.patch",
           "min_improvement_bips": null,
           "model": "",
-          "page": "pedersen/s/61f0009e252edf3432a78377894ecfed5bfc0062.html",
           "reason": "1.0237239504094613 beats 1 by >= 0.01",
           "record_before": 1.0,
           "runs": [
@@ -2753,7 +2779,6 @@
           "diff": "diffs/pedersen/5b344eacf1e0d9a21b219afba9e51156869eea4c.patch",
           "min_improvement_bips": null,
           "model": "",
-          "page": "pedersen/s/5b344eacf1e0d9a21b219afba9e51156869eea4c.html",
           "reason": "claims 1.0237444378144849 vs record 1; promotion decides",
           "record_before": 1.0,
           "runs": [
@@ -2788,7 +2813,6 @@
           "diff": null,
           "min_improvement_bips": null,
           "model": "",
-          "page": null,
           "reason": "",
           "record_before": null,
           "runs": [
@@ -2842,7 +2866,6 @@
           "diff": null,
           "min_improvement_bips": null,
           "model": "",
-          "page": "pedersen/s/254a9e5b3234d04695903390ec641447e8956b24.html",
           "reason": "verify failed",
           "record_before": null,
           "runs": [
@@ -2876,8 +2899,14 @@
           "value": 1.0237309460732131
         }
       ],
+      "budget": [],
       "context": null,
+      "cost": null,
       "direction": "maximise",
+      "display": {
+        "name": "pedersen",
+        "title": "Pedersen hash on the STARK curve (cairo-vm builtin path)"
+      },
       "editable": [
         "candidate/src"
       ],
@@ -2893,6 +2922,7 @@
       "metric": "speedup",
       "min_improvement_bips": 100,
       "page": "pedersen/index.html",
+      "patch_mode": false,
       "prompt": null,
       "record": {
         "at": "2026-09-30T19:09:05Z",
@@ -2900,6 +2930,7 @@
         "status": "promoted",
         "value": 1.0237309460732131
       },
+      "rules_file": false,
       "slug": "pedersen",
       "state": "closed",
       "status": "closed",
@@ -2934,7 +2965,7 @@
       "to_beat_strict": false
     }
   ],
-  "generated_at": "2026-12-05T18:42:04Z",
+  "generated_at": "2026-12-05T18:49:21Z",
   "site": {
     "accent": "#0f6b7a",
     "accent_dark": "#5cc3d1",
@@ -2942,6 +2973,6 @@
     "repo": null,
     "title": "Auto-research challenges"
   },
-  "site_schema_version": 1,
+  "site_schema_version": 2,
   "upcoming": []
 }
