@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T18:26:55Z",
+  "generated_at": "2026-12-05T18:30:33Z",
   "pulls": [
     {
       "author": "Ryun1",
@@ -7,14 +7,6 @@
       "draft": false,
       "number": 128,
       "title": "site redesign, cb score on work/, cb submit",
-      "challenges": []
-    },
-    {
-      "author": "Ryun1",
-      "created_at": "2026-12-05T17:47:22Z",
-      "draft": false,
-      "number": 127,
-      "title": "ci: cache cargo builds; a cached cb only where its output is a claim",
       "challenges": []
     },
     {
