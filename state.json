@@ -1,14 +1,6 @@
 {
-  "generated_at": "2026-12-06T14:41:04Z",
+  "generated_at": "2026-12-06T14:52:45Z",
   "pulls": [
-    {
-      "author": "Ryun1",
-      "created_at": "2026-12-06T14:07:19Z",
-      "draft": false,
-      "number": 132,
-      "title": "site: challenge page order (records under the chart, compact Room left, Enter, About); cb 0.6.1",
-      "challenges": []
-    },
     {
       "author": "Ryun1",
       "created_at": "2026-11-24T20:42:53Z",
