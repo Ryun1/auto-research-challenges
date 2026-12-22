@@ -1,6 +1,14 @@
 {
-  "generated_at": "2026-12-21T13:29:37Z",
+  "generated_at": "2026-12-22T03:30:22Z",
   "pulls": [
+    {
+      "author": "Ryun1",
+      "created_at": "2026-12-22T03:28:03Z",
+      "draft": false,
+      "number": 143,
+      "title": "cb: decide a promotion on the mean of its runs (decision = \"pooled\")",
+      "challenges": []
+    },
     {
       "author": "Ryun1",
       "created_at": "2026-12-07T20:06:46Z",
