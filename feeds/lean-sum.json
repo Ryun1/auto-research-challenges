@@ -13,8 +13,8 @@
   "board": [],
   "challenge": "lean-sum",
   "feed_schema_version": 1,
-  "fetched_at": "2026-12-27T12:02:20Z",
-  "generated_at": "2026-12-27T12:02:20Z",
+  "fetched_at": "2026-12-28T14:47:49Z",
+  "generated_at": "2026-12-28T14:47:49Z",
   "policy": {
     "allowed_paths": [
       "challenges/lean-sum/candidate/**"
